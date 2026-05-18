@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>unchanged_Apploved</fullName>
+    <active>false</active>
+    <description>E_PA_DEV-1740 【問題調査・修正】DEV-1665で改修いただいた「承認済の見積のシステム制限につきまして」
+https://phoneappli.backlog.jp/view/E_PA_DEV-1740</description>
+    <errorConditionFormula>AND(
+ OR(
+  PRIORVALUE(UnitPrice) &lt;&gt; UnitPrice,
+  PRIORVALUE(Quantity) &lt;&gt; Quantity,
+  ISNEW()
+ ),
+ ISPICKVAL(Quote.Status__c, &apos;承認済み&apos;)
+)</errorConditionFormula>
+    <errorMessage>◆状況が承認済みのため、小計（総額）の変更、
+または新たに見積商品の作成はできません</errorMessage>
+</ValidationRule>

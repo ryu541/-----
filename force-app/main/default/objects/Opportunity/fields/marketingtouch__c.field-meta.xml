@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>marketingtouch__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>宣伝・広報・カスタマーサクセスなどの活動でマーケティング本部が貢献した売上</inlineHelpText>
+    <label>マーケティング本部タッチ</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

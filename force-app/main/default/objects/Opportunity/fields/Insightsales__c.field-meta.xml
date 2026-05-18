@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insightsales__c</fullName>
+    <label>インサイドセールス</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>成田 絵里香</fullName>
+                <default>false</default>
+                <label>成田 絵里香</label>
+            </value>
+            <value>
+                <fullName>蒔苗 千賀</fullName>
+                <default>false</default>
+                <label>蒔苗 千賀</label>
+            </value>
+            <value>
+                <fullName>佐藤 正章</fullName>
+                <default>false</default>
+                <label>佐藤 正章</label>
+            </value>
+            <value>
+                <fullName>朱本 楽音</fullName>
+                <default>false</default>
+                <label>朱本 楽音</label>
+            </value>
+            <value>
+                <fullName>嶋崎 麻央</fullName>
+                <default>false</default>
+                <label>嶋崎 麻央</label>
+            </value>
+            <value>
+                <fullName>財前 陸</fullName>
+                <default>false</default>
+                <label>財前 陸</label>
+            </value>
+            <value>
+                <fullName>川嶋 庸介</fullName>
+                <default>false</default>
+                <label>川嶋 庸介</label>
+            </value>
+            <value>
+                <fullName>野々山 賢</fullName>
+                <default>false</default>
+                <label>野々山 賢</label>
+            </value>
+            <value>
+                <fullName>小林 佑輔</fullName>
+                <default>false</default>
+                <label>小林 佑輔</label>
+            </value>
+            <value>
+                <fullName>渡辺 恭平</fullName>
+                <default>false</default>
+                <label>渡辺 恭平</label>
+            </value>
+            <value>
+                <fullName>銀羽 麻莉奈</fullName>
+                <default>false</default>
+                <label>銀羽 麻莉奈</label>
+            </value>
+            <value>
+                <fullName>藤田 友佳子</fullName>
+                <default>false</default>
+                <label>藤田 友佳子</label>
+            </value>
+            <value>
+                <fullName>貞包 千枝</fullName>
+                <default>false</default>
+                <label>貞包 千枝</label>
+            </value>
+            <value>
+                <fullName>谷口 真也</fullName>
+                <default>false</default>
+                <label>谷口 真也</label>
+            </value>
+            <value>
+                <fullName>岡本 浩樹</fullName>
+                <default>false</default>
+                <label>岡本 浩樹</label>
+            </value>
+            <value>
+                <fullName>佐々木 颯皇</fullName>
+                <default>false</default>
+                <label>佐々木 颯皇</label>
+            </value>
+            <value>
+                <fullName>畠田 星夜</fullName>
+                <default>false</default>
+                <label>畠田 星夜</label>
+            </value>
+            <value>
+                <fullName>古沢 良輔</fullName>
+                <default>false</default>
+                <label>古沢 良輔</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

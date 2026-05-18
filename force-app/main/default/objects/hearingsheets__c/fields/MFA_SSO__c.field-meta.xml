@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MFA_SSO__c</fullName>
+    <label>MFAを有効化しているあたり、SSO（シングルサインオン）はご利用されております</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>使用している</fullName>
+                <default>false</default>
+                <label>使用している</label>
+            </value>
+            <value>
+                <fullName>使用していない</fullName>
+                <default>false</default>
+                <label>使用していない</label>
+            </value>
+            <value>
+                <fullName>不明</fullName>
+                <default>false</default>
+                <label>不明</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

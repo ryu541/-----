@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>kobaisection_limit</fullName>
+    <active>false</active>
+    <description>発注担当者以外は購買セクションに入力できないようにする
+権限のところを後で編集する必要あり</description>
+    <errorConditionFormula>OR(
+ AND(
+  OR(
+   ISCHANGED(hachubi__c),
+   ISCHANGED(hasyumemo__c)
+  ),
+ NOT($Permission.approval_custom)
+ ),
+ AND(
+  ISNEW(),
+  OR(
+   NOT(ISBLANK(hachubi__c)),
+   NOT(ISBLANK(hasyumemo__c))
+  ),
+  NOT($Permission.approval_custom)
+ )
+)</errorConditionFormula>
+    <errorMessage>発注日、発注書ファイル名/備考は発注者担当者のみ編集ができます</errorMessage>
+</ValidationRule>

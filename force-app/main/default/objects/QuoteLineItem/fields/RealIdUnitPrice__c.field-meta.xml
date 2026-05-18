@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RealIdUnitPrice__c</fullName>
+    <description>E_PA_DEV-805 【設定要望】[商談商品､見積品目] 新プランの商品が含まれるときだけ､商談商品項目｢実質ID単価｣の入力を必須にしてほしい</description>
+    <label>E/U向け最低価格</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salesforce_Lead__c</fullName>
+    <label>Salesforce利用有無</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>不明</fullName>
+                <default>false</default>
+                <label>不明</label>
+            </value>
+            <value>
+                <fullName>利用していない</fullName>
+                <default>false</default>
+                <label>利用していない/今後導入予定なし</label>
+            </value>
+            <value>
+                <fullName>今後導入予定あり</fullName>
+                <default>false</default>
+                <label>今後導入予定あり</label>
+            </value>
+            <value>
+                <fullName>利用中</fullName>
+                <default>false</default>
+                <label>利用中</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

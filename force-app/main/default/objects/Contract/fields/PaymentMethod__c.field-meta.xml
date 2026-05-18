@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PaymentMethod__c</fullName>
+    <label>支払い方法</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>月々請求</fullName>
+                <default>false</default>
+                <label>月々請求</label>
+            </value>
+            <value>
+                <fullName>年間一括</fullName>
+                <default>false</default>
+                <label>年間一括</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

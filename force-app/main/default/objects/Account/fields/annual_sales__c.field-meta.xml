@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>annual_sales__c</fullName>
+    <label>年間売上（反社チェック用）</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>100万以上</fullName>
+                <default>false</default>
+                <label>100万以上</label>
+            </value>
+            <value>
+                <fullName>100万以下</fullName>
+                <default>false</default>
+                <label>100万以下</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

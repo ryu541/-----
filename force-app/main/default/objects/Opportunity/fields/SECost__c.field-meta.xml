@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SECost__c</fullName>
+    <description>4/11 ITチーム末武変更</description>
+    <inlineHelpText>商談商品の原価欄にも別途入力が必要です</inlineHelpText>
+    <label>社内SE原価</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Currency</type>
+</CustomField>

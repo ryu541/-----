@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PEOPLE__c</fullName>
+    <label>PEOPLEを展開するときの温度感や展開の方法について</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>トップダウン方式</fullName>
+                <default>false</default>
+                <label>トップダウン方式</label>
+            </value>
+            <value>
+                <fullName>全社課題として取り組み</fullName>
+                <default>false</default>
+                <label>全社課題として取り組み</label>
+            </value>
+            <value>
+                <fullName>一部部署の課題解決（情シスや人事等）</fullName>
+                <default>false</default>
+                <label>一部部署の課題解決（情シスや人事等）</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

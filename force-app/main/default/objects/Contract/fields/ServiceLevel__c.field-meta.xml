@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ServiceLevel__c</fullName>
+    <label>サービスレベル</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>917NDB Cisco（Smartnet）</fullName>
+                <default>false</default>
+                <label>9-17センドバック Cisco（Smartnet）</label>
+            </value>
+            <value>
+                <fullName>9-17オンサイト Cisco（Smartnet）</fullName>
+                <default>false</default>
+                <label>9-17オンサイト Cisco（Smartnet）</label>
+            </value>
+            <value>
+                <fullName>24365 Cisco（Smartnet）</fullName>
+                <default>false</default>
+                <label>24365 Cisco（Smartnet）</label>
+            </value>
+            <value>
+                <fullName>CTCSP（自営保守）</fullName>
+                <default>false</default>
+                <label>9-17 CTCSP（自営保守）</label>
+            </value>
+            <value>
+                <fullName>24365CTCSP（自営保守）</fullName>
+                <default>false</default>
+                <label>24365 CTCSP（自営保守）</label>
+            </value>
+            <value>
+                <fullName>NOP（自営保守）</fullName>
+                <default>false</default>
+                <label>NOP（自営保守）</label>
+            </value>
+            <value>
+                <fullName>PA自営保守</fullName>
+                <default>false</default>
+                <label>PA自営保守</label>
+            </value>
+            <value>
+                <fullName>その他メーカーサポート</fullName>
+                <default>false</default>
+                <label>その他メーカーサポート</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

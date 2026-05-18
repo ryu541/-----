@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractDetailId__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>契約明細名</label>
+    <referenceTo>ContractDetails__c</referenceTo>
+    <relationshipLabel>商品属性</relationshipLabel>
+    <relationshipName>ProductAttributeValues</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

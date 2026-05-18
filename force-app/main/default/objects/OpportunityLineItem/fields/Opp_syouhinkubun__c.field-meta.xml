@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opp_syouhinkubun__c</fullName>
+    <externalId>false</externalId>
+    <formula>TEXT( PricebookEntry.Product2.syouhinkubun__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>承認プロセス用</inlineHelpText>
+    <label>◆承認区分</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

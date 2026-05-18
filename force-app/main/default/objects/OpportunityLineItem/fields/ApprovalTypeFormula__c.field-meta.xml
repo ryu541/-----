@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ApprovalTypeFormula__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF (AND(TEXT(Opportunity.channel__c) = &quot;KDDI&quot;, TEXT(PricebookEntry.Product2.syouhinkubun__c) = &quot;PA PEOPLE&quot;), &quot;KDDI&quot;, 
+CASE( PricebookEntry.Product2.syouhinkubun__c,
+&quot;オンプレライセンス&quot;,&quot;F-1&quot;,
+&quot;フロー物販&quot;,&quot;F-2&quot;,
+&quot;フロー構築作業&quot;,&quot;F-3 &quot;,
+&quot;PA PEOPLE名刺&quot;,&quot;F-4 &quot;,
+&quot;PA PEOPLE名刺（レゴリス）&quot;,&quot;F-5 &quot;,
+&quot;SFDC名刺（ランスケ）&quot;,&quot;F-6 &quot;,
+&quot;SFDC名刺（レゴリス）&quot;,&quot;F-7 &quot;,
+&quot;イニシャル（PA PEOPLE）&quot;,&quot;F-8&quot;,
+&quot;イニシャル（PAP4SF）&quot;,&quot;F-9&quot;,
+&quot;PA PEOPLE&quot;,&quot;S-1&quot;,
+&quot;OLP&quot;,&quot;S-2&quot;,
+&quot;COM PA PEOPLE&quot;,&quot;S-3&quot;,
+&quot;PAP4SF&quot;,&quot;S-4&quot;,
+&quot;PAP4SFオプション&quot;,&quot;S-5&quot;,
+&quot;オンプレ保守&quot;,&quot;S-6&quot;,
+&quot;保守管理費&quot;,&quot;S-7&quot;,
+&quot;ファシリティ工事　１&quot;,&quot;FA-1&quot;,
+&quot;ファシリティ物販　２&quot;,&quot;FA-2&quot;,
+&quot;ファシリティ保守　３&quot;,&quot;FA-3&quot;,
+&quot;Success assist&quot;,&quot;C-1&quot;,
+&quot;WSS&quot;,&quot;C-3&quot;,
+&quot;WCS&quot;,&quot;C-4&quot;,
+&quot;マニュアル承認&quot;,&quot;Other&quot;,
+&quot;営業支援チームFIX&quot;,&quot;SS&quot;,
+&quot;マネージャー承認&quot;,&quot;MG&quot;,
+&quot;原価承認&quot;,&quot;CA&quot;,
+&quot;PEOPLE Enterprise&quot;,&quot;RTKE&quot;,
+&quot;LITイニシャル（初期費用）&quot;,&quot;PR-1&quot;,
+&quot;LITイニシャル（変更費用）&quot;,&quot;PR-2&quot;,
+&quot;STD/ADVイニシャル&quot;,&quot;STD/ADV&quot;,
+&quot;新PAP導入支援&quot;,&quot;PO-1&quot;,
+&quot;新PAP&quot;,&quot;PAP&quot;,
+&quot;新DISC&quot;,&quot;DISC&quot;,
+&quot;&quot;)
+)</formula>
+    <label>◆承認プロセス種類(数式)</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

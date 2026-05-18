@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>notrecordupdate</fullName>
+    <active>false</active>
+    <description>レコードが承認済の場合、営業支援チームとサービスオペレーションチーム以外はレコードを編集できません。</description>
+    <errorConditionFormula>IF(
+AND(
+ISPICKVAL( status__c  ,&apos;承認済&apos;),
+NOT(OR($UserRole.Name = &quot;営業支援チーム&quot;,$UserRole.Name = &quot;サービスオペレーション&quot;)
+)
+),
+OR(
+ISCHANGED(background__c),
+ISCHANGED(detail__c),
+ISCHANGED(agreement__c),
+ISCHANGED(approvalmenber__c),
+ISCHANGED(status__c),
+ISCHANGED(PEOPLEIrregularTermsofOffer__c),
+ISCHANGED(contract_PEOPLE__c)
+),
+false
+)</errorConditionFormula>
+    <errorMessage>レコードが承認済の場合、営業支援チームとサービスオペレーションチームのみ編集可能です</errorMessage>
+</ValidationRule>

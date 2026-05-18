@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BillingUnit__c</fullName>
+    <description>1. 請求は 請求単位（月）[DemandPeriod__c] と ■契約期間（月）[keiyakukikan2__c] を使ってまとめて算出する
+        1. ■契約期間（月）= 12、 請求単位（月） = 4 ならば3つの請求ができる
+        2. あまりが出る時は初月にあまりを寄せて作成する
+            1. 例)■契約期間（月） = 12、 請求単位（月） = 5
+                1. 請求1
+                    1. 7 (5+2)
+                2. 請求2
+                    1. 5
+        https://phoneappli.quip.com/hdbtAxCsVgYq/PhoneAppli202008</description>
+    <externalId>false</externalId>
+    <label>請求単位</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

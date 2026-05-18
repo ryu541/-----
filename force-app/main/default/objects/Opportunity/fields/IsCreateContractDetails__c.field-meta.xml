@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsCreateContractDetails__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>チェックONで保存するとこの商談の「契約」[ContractId] に設定されている契約に対して、商談商品を元に契約明細レコードを作成します</description>
+    <inlineHelpText>チェックONで保存するとこの商談の「契約」[ContractId] に設定されている契約に対して、商談商品を元に契約明細レコードを作成します</inlineHelpText>
+    <label>契約明細レコード作成</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ApprovalProcessPriority__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE( ApprovalProcessTypeSystem__c ,
+&quot;F-1&quot;,2,
+&quot;F-2&quot;,2,
+&quot;F-3&quot;,5,
+&quot;F-4&quot;,2,
+&quot;F-5&quot;,2,
+&quot;F-6&quot;,2,
+&quot;F-7&quot;,2,
+&quot;F-8&quot;,1,
+&quot;F-9&quot;,3,
+&quot;F-10&quot;,3,
+&quot;FA-1&quot;,4,
+&quot;FA-2&quot;,3,
+&quot;FA-3&quot;,4,
+&quot;S-1&quot;,2,
+&quot;S-2&quot;,2,
+&quot;S-3&quot;,2,
+&quot;S-4&quot;,2,
+&quot;S-5&quot;,3,
+&quot;S-6&quot;,2,
+&quot;S-7&quot;,5,
+&quot;C-1&quot;,4,
+&quot;C-3&quot;,6,
+&quot;C-4&quot;,6,
+&quot;Other&quot;,4,
+&quot;SS&quot;,0,
+&quot;MG&quot;,1,
+&quot;CA&quot;,1,
+&quot;KDDI&quot;,2,
+&quot;RTKE&quot;,6,
+&quot;PR-1&quot;,1,
+&quot;PR-2&quot;,1,
+&quot;PAP&quot;,6,
+&quot;STD/ADV&quot;,3,
+&quot;PO-1&quot;,2,
+0
+)</formula>
+    <inlineHelpText>承認プロセス</inlineHelpText>
+    <label>◆承認プロセス優先度</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

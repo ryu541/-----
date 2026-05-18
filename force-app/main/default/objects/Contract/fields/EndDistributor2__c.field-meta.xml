@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EndDistributor2__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>契約関連商談から反映</description>
+    <inlineHelpText>契約関連商談から反映</inlineHelpText>
+    <label>商流②</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>契約 (商流②)</relationshipLabel>
+    <relationshipName>EndDistributor2sContracts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

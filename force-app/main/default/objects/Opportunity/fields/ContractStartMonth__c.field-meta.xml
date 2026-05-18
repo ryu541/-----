@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractStartMonth__c</fullName>
+    <formula>DATEVALUE(TEXT(YEAR(  ContractStartDate__c   )) + &quot;-&quot; + TEXT(MONTH( ContractStartDate__c )) + &quot;-&quot; + &quot;01&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>契約開始月(基準月)</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

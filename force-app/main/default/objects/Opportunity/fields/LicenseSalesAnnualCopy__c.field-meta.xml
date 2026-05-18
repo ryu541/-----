@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LicenseSalesAnnualCopy__c</fullName>
+    <description>本番移行時点でStage8以上の商談の「ACV(営業本部)」のコピー Stage7以下の場合は0を設定する https://phoneappli.backlog.jp/view/E_PA_DEV-661</description>
+    <label>○ACV（営業本部）</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Currency</type>
+</CustomField>

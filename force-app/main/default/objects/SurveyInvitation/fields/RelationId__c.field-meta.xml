@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RelationId__c</fullName>
+    <description>プロセスビルダー「【共通】ToDo作成後、アンケートへの招待を作成」を実行した場合に自動的にToDoのIDを埋める</description>
+    <externalId>true</externalId>
+    <inlineHelpText>プロセスビルダー「【共通】ToDo作成後、アンケートへの招待を作成」を実行した場合に自動的にToDoのIDを埋める</inlineHelpText>
+    <label>関連先ID</label>
+    <length>18</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

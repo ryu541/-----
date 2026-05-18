@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>loudPartnerContractAvailable__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>パートナ契約締結状況に移行したため廃止</description>
+    <label>クラウドパートナー契約有り</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

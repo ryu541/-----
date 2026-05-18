@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TotalPriceAll__c</fullName>
+    <formula>if( DemandPeriodRef__c &gt; 0
+, UnitPriceMonthly__c * DemandPeriodRef__c * Quantity
+, UnitPriceMonthly__c * Quantity
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>「販売価格（月）」×「数量」×「請求単位（月）」</inlineHelpText>
+    <label>合計金額（総額）</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Currency</type>
+</CustomField>

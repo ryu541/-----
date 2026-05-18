@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field_meishi_service__c</fullName>
+    <label>名刺管理</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>未導入（または個人利用）</fullName>
+                <default>false</default>
+                <label>未導入（または個人利用）</label>
+            </value>
+            <value>
+                <fullName>Sansan</fullName>
+                <default>false</default>
+                <label>Sansan</label>
+            </value>
+            <value>
+                <fullName>SmartVisca</fullName>
+                <default>false</default>
+                <label>SmartVisca</label>
+            </value>
+            <value>
+                <fullName>Camcard</fullName>
+                <default>false</default>
+                <label>Camcard</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

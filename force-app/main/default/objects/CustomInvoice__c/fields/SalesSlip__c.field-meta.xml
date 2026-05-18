@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SalesSlip__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>E_FY20_SF_REBOOT_PRJ-94 請求：項目作成希望：売上伝票（チェック項目）　目的：チーム内Wチェック
+渡邊咲江さん要望により追加</description>
+    <label>売上伝票</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

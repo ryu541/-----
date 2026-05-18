@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LINER_WORKS__c</fullName>
+    <description>E_PA_DEV-468 【設定・改修要望】契約オブジェクトへの項目追加依頼</description>
+    <externalId>false</externalId>
+    <label>LW連携オプションライセンス数</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

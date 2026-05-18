@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Support__c</fullName>
+    <label>対応依頼先</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>リクエストプレゼンへ</fullName>
+                <default>false</default>
+                <label>リクエストプレゼンへ</label>
+            </value>
+            <value>
+                <fullName>開発部へ(Backlogへ)</fullName>
+                <default>false</default>
+                <label>開発部へ(Backlogへ)</label>
+            </value>
+            <value>
+                <fullName>営業へ</fullName>
+                <default>false</default>
+                <label>営業へ</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

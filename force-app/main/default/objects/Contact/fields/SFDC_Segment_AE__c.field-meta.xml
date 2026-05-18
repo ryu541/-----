@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SFDC_Segment_AE__c</fullName>
+    <label>SFDCセグメント(AE)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CBU SB</fullName>
+                <default>false</default>
+                <label>CBU SB</label>
+            </value>
+            <value>
+                <fullName>CBU GRB</fullName>
+                <default>false</default>
+                <label>CBU GRB</label>
+            </value>
+            <value>
+                <fullName>CBU SGRB</fullName>
+                <default>false</default>
+                <label>CBU SGRB</label>
+            </value>
+            <value>
+                <fullName>MM</fullName>
+                <default>false</default>
+                <label>MM</label>
+            </value>
+            <value>
+                <fullName>GB</fullName>
+                <default>false</default>
+                <label>GB</label>
+            </value>
+            <value>
+                <fullName>EBU</fullName>
+                <default>false</default>
+                <label>EBU</label>
+            </value>
+            <value>
+                <fullName>RGN CBU</fullName>
+                <default>false</default>
+                <label>RGN CBU</label>
+            </value>
+            <value>
+                <fullName>RGN EBU</fullName>
+                <default>false</default>
+                <label>RGN EBU</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

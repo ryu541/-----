@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>others_sendobject__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>その他を選択した場合に入力</inlineHelpText>
+    <label>接続予定のオブジェクトを教えてください</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PartnerContract_Conclusion_Status__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    INCLUDES(DemandAccount__r.PartnerContract_Conclusion_Status__c, &apos;PA PEOPLE&apos;),
+    &apos;PA PEOPLE； &apos; ,
+    &apos;&apos;
+) + IF(
+    INCLUDES(DemandAccount__r.PartnerContract_Conclusion_Status__c, &apos;App Exchange製品&apos;),
+    &apos;App Exchange製品； &apos;,
+    &apos;&apos;
+) + IF(
+    INCLUDES(DemandAccount__r.PartnerContract_Conclusion_Status__c, &apos;PA CLOUD&apos;),
+    &apos;PA CLOUD； &apos;,
+    &apos;&apos;
+) + IF(
+    INCLUDES(DemandAccount__r.PartnerContract_Conclusion_Status__c, &apos;PA CLOUD Enterprise&apos;),
+    &apos;PA CLOUD Enterprise； &apos;,
+    &apos;&apos;
+) + IF(
+    INCLUDES(DemandAccount__r.PartnerContract_Conclusion_Status__c, &apos;オンプレミス&apos;),
+    &apos;オンプレミス； &apos;,
+    &apos;&apos;
+)</formula>
+    <label>パートナ契約締結状況（販売可能商材）</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

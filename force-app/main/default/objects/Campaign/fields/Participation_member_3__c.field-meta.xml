@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Participation_member_3__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>その他参加メンバー</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Campaign_User3</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

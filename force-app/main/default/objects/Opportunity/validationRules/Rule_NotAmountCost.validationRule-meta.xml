@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rule_NotAmountCost</fullName>
+    <active>false</active>
+    <description>新確度　
+商談フェーズが受注済みの時、商談内の&quot;金額&quot;、&quot;MRR原価&quot;の編集をできなくする。</description>
+    <errorConditionFormula>AND(
+ISPICKVAL(StageName, &quot;受注済&quot;),
+OR(
+ISCHANGED(Amount),
+ISCHANGED(MRR_Product_cost__c)
+)
+)</errorConditionFormula>
+    <errorMessage>商談が受注済みの場合、「金額」「MRR原価」の編集ができません。</errorMessage>
+</ValidationRule>

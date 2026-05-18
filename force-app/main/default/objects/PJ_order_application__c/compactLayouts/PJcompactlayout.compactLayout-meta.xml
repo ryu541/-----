@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PJcompactlayout</fullName>
+    <fields>Name</fields>
+    <fields>Status__c</fields>
+    <fields>hachusaki__c</fields>
+    <fields>hachukingaku__c</fields>
+    <label>PJ発注申請レイアウト</label>
+</CompactLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MainContact__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>受注後、取引先主担当者にフォローメールをお送りするため、チェックボックスを作成しました。
+受注しましたら、必ずチェックを入れて頂くよう、お願いいたします。</description>
+    <label>サポート担当者</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

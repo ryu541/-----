@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>monthly_price__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>参考価格:リスト価格、月額単価:販売価格、金額:販売価格×契約月数の表記になります</inlineHelpText>
+    <label>月額単価あり</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

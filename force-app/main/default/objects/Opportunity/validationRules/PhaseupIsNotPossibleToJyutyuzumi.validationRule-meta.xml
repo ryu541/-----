@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PhaseupIsNotPossibleToJyutyuzumi</fullName>
+    <active>false</active>
+    <description>完了フェーズを選択する際、必ず承認申請を介して変更させる。</description>
+    <errorConditionFormula>AND(
+OpportunityApprovedFlag__c = false,
+OR(
+ISPICKVAL(StageName, &apos;受注済&apos;),
+ISPICKVAL(StageName, &apos;売上計上済&apos;)
+),
+OR(
+ISCHANGED(StageName),
+ISNEW()
+)
+)</errorConditionFormula>
+    <errorMessage>完了フェーズへの変更には、［承認申請］ボタンを押してください。承認完了後、自動で更新されます。</errorMessage>
+</ValidationRule>

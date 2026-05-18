@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EU_Officetour_Visitday__c</fullName>
+    <formula>Account.EU_Office_tour_date__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>取引先レコードを参照</inlineHelpText>
+    <label>E/Uオフィスツアー来訪日</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

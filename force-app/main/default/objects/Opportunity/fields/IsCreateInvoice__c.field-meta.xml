@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsCreateInvoice__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>チェックONにして保存したときに商談受注済みの場合に請求明細データを再作成します。
+作成済みの請求明細データは削除されます。
+作成後に自動的にチェックOFFになります。</description>
+    <inlineHelpText>チェックONにして保存したときに商談受注済みの場合に請求明細データを再作成します。
+作成済みの請求明細データは削除されます。
+作成後に自動的にチェックOFFになります。</inlineHelpText>
+    <label>請求書データ作成</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

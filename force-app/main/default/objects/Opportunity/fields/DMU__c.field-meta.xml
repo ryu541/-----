@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DMU__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>決裁権者に会えている場合は決済権者を選択。</inlineHelpText>
+    <label>決裁権者</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>商談 (決裁権者)</relationshipLabel>
+    <relationshipName>dmucontact</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

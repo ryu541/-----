@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NextContactTarget2__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>■次回コンタクトすべき相手</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>商談 (■次回コンタクトすべき相手)</relationshipLabel>
+    <relationshipName>NextContactTarget8Ken</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

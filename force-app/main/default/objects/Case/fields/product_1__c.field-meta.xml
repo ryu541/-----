@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>product_1__c</fullName>
+    <label>製品種別</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Phone Appli for オフィスリンク</fullName>
+                <default>false</default>
+                <label>Phone Appli for オフィスリンク</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI PEOPLE</fullName>
+                <default>false</default>
+                <label>PHONE APPLI PEOPLE</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI PEOPLE(NTTcom)</fullName>
+                <default>false</default>
+                <label>PHONE APPLI PEOPLE(NTTcom)</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI PEOPLE Enterprise</fullName>
+                <default>false</default>
+                <label>PHONE APPLI PEOPLE Enterprise</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん</fullName>
+                <default>false</default>
+                <label>連絡とれるくん</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん（KDDI）</fullName>
+                <default>false</default>
+                <label>連絡とれるくん（KDDI）</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん（HIENG）</fullName>
+                <default>false</default>
+                <label>連絡とれるくん（HIENG）</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん（オプション）</fullName>
+                <default>false</default>
+                <label>連絡とれるくん（オプション）</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん（まとめ買い）</fullName>
+                <default>false</default>
+                <label>連絡とれるくん（まとめ買い）</label>
+            </value>
+            <value>
+                <fullName>シンカ携帯pop&apos;n</fullName>
+                <default>false</default>
+                <label>シンカ携帯pop&apos;n</label>
+            </value>
+            <value>
+                <fullName>UCaaS</fullName>
+                <default>false</default>
+                <label>【UC】UCaaS</label>
+            </value>
+            <value>
+                <fullName>PACD</fullName>
+                <default>true</default>
+                <label>【CS】PACD</label>
+            </value>
+            <value>
+                <fullName>PA Cloud Enterprise</fullName>
+                <default>false</default>
+                <label>【CS】PA Cloud Enterprise</label>
+            </value>
+            <value>
+                <fullName>Qumo for PhoneAppli</fullName>
+                <default>false</default>
+                <label>【CS】Qumo for PhoneAppli</label>
+            </value>
+            <value>
+                <fullName>PACD Cloud</fullName>
+                <default>false</default>
+                <label>【CS】PACD CLOUD</label>
+            </value>
+            <value>
+                <fullName>WebD</fullName>
+                <default>false</default>
+                <label>【CS】WebD</label>
+            </value>
+            <value>
+                <fullName>MACD</fullName>
+                <default>false</default>
+                <label>【CS】MACD</label>
+            </value>
+            <value>
+                <fullName>Cisco UC機器</fullName>
+                <default>false</default>
+                <label>【CS】Cisco UC機器</label>
+            </value>
+            <value>
+                <fullName>個別開発製品</fullName>
+                <default>false</default>
+                <label>【CS】個別開発製品</label>
+            </value>
+            <value>
+                <fullName>DPU</fullName>
+                <default>false</default>
+                <label>【CS】DPU</label>
+            </value>
+            <value>
+                <fullName>LR</fullName>
+                <default>false</default>
+                <label>【CS】LR</label>
+            </value>
+            <value>
+                <fullName>一斉同報</fullName>
+                <default>false</default>
+                <label>【CS】一斉同報</label>
+            </value>
+            <value>
+                <fullName>災害伝言ダイヤル</fullName>
+                <default>false</default>
+                <label>【CS】災害伝言ダイヤル</label>
+            </value>
+            <value>
+                <fullName>ビデオ会議予約システム</fullName>
+                <default>false</default>
+                <label>【CS】ビデオ会議予約システム</label>
+            </value>
+            <value>
+                <fullName>EZDX</fullName>
+                <default>false</default>
+                <label>【CS】EZDX</label>
+            </value>
+            <value>
+                <fullName>運用支援サービス（旧トロ&amp;旧NTS案件）</fullName>
+                <default>false</default>
+                <label>【CS】運用支援サービス（旧トロ&amp;旧NTS案件）</label>
+            </value>
+            <value>
+                <fullName>【CS】連絡とれるくん Enterprise</fullName>
+                <default>false</default>
+                <label>【CS】連絡とれるくん Enterprise</label>
+            </value>
+            <value>
+                <fullName>PACA for Salesforce</fullName>
+                <default>false</default>
+                <label>PACA for Salesforce</label>
+            </value>
+            <value>
+                <fullName>PAsync</fullName>
+                <default>false</default>
+                <label>PAsync</label>
+            </value>
+            <value>
+                <fullName>PAONE</fullName>
+                <default>false</default>
+                <label>PAONE</label>
+            </value>
+            <value>
+                <fullName>Vison Go</fullName>
+                <default>false</default>
+                <label>VISION</label>
+            </value>
+            <value>
+                <fullName>Thanks_Go</fullName>
+                <default>false</default>
+                <label>THANKS</label>
+            </value>
+            <value>
+                <fullName>【CL】POP&apos;N</fullName>
+                <default>false</default>
+                <label>【CL】POP&apos;N</label>
+            </value>
+            <value>
+                <fullName>【CL】災害伝言ダイヤル</fullName>
+                <default>false</default>
+                <label>【CL】災害伝言ダイヤル</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+            <value>
+                <fullName>【CS】Web電話帳ソリューションⅡ</fullName>
+                <default>false</default>
+                <label>【CS】Web電話帳ソリューションⅡ</label>
+            </value>
+            <value>
+                <fullName>オンプレ連絡とれるくん</fullName>
+                <default>false</default>
+                <label>【CS】オンプレ連絡とれるくん</label>
+            </value>
+            <value>
+                <fullName>【PA】社内PJ</fullName>
+                <default>false</default>
+                <label>【PA】社内PJ</label>
+            </value>
+            <value>
+                <fullName>■使用停止</fullName>
+                <default>false</default>
+                <label>■使用停止</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん(PhoneAppli)</fullName>
+                <default>false</default>
+                <label>【CL】連絡とれるくん(PhoneAppli)</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん(Web電話帳ソリューションⅡ)</fullName>
+                <default>false</default>
+                <label>連絡とれるくん(Web電話帳ソリューションⅡ)</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん（NTTCom版）</fullName>
+                <default>false</default>
+                <label>【CL】連絡とれるくん（NTTCom版）</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん（KDDI版）</fullName>
+                <default>false</default>
+                <label>【CL】連絡とれるくん（KDDI版）</label>
+            </value>
+            <value>
+                <fullName>連絡とれるくん With居場所わかるくん</fullName>
+                <default>false</default>
+                <label>【CL】連絡とれるくん With居場所わかるくん</label>
+            </value>
+            <value>
+                <fullName>aUC/BizUC</fullName>
+                <default>false</default>
+                <label>【CL】aUC/BizUC</label>
+            </value>
+            <value>
+                <fullName>オフィスリンク＋</fullName>
+                <default>false</default>
+                <label>【CL】オフィスリンク＋</label>
+            </value>
+            <value>
+                <fullName>【CL】連絡とれるくん</fullName>
+                <default>false</default>
+                <label>【CL】連絡とれるくん</label>
+            </value>
+            <value>
+                <fullName>【CL】会議かえるくん</fullName>
+                <default>false</default>
+                <label>【CL】会議かえるくん</label>
+            </value>
+            <value>
+                <fullName>PA Cloud</fullName>
+                <default>false</default>
+                <label>【CL】PA CLOUD</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI PEOPLEエンタープライズ</fullName>
+                <default>false</default>
+                <label>PHONE APPLI PEOPLEエンタープライズ</label>
+            </value>
+            <value>
+                <fullName>オフィスサポート</fullName>
+                <default>false</default>
+                <label>オフィスサポート</label>
+            </value>
+            <value>
+                <fullName>PhoneAppli for Salesforce</fullName>
+                <default>false</default>
+                <label>PEOPLE for Salesforce</label>
+            </value>
+            <value>
+                <fullName>PA PEOPLE for Salesforce LINE WORKS</fullName>
+                <default>false</default>
+                <label>PEOPLE for Salesforce LINE WORKS</label>
+            </value>
+            <value>
+                <fullName>LINER W</fullName>
+                <default>false</default>
+                <label>LINER W</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI PEOPLE アダプタ</fullName>
+                <default>false</default>
+                <label>PHONE APPLI PEOPLE アダプタ</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

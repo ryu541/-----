@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Guide__c</fullName>
+    <defaultValue>&quot;↑のリンク先の｢見積書｣ボタンを押下して､見積書の内容を確認をしてください。Excel見積申請にチェックが入っている場合は、リンク先「添付ファイル」のExcel見積を確認してください。&quot;</defaultValue>
+    <description>見積承認画面用</description>
+    <externalId>false</externalId>
+    <label>承認方法ガイド</label>
+    <length>200</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

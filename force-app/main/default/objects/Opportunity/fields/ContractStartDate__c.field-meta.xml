@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractStartDate__c</fullName>
+    <description>E_PA_DEV-108で追加
+E_FY20_SF_REBOOT_PRJ-150 ラベル変更：項目「契約開始日」→「契約開始日(基準日)」 でラベル変更</description>
+    <inlineHelpText>見積書、開通通知、請求書、社内顧客管理などに反映されます</inlineHelpText>
+    <label>契約開始日(基準日)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Date</type>
+</CustomField>

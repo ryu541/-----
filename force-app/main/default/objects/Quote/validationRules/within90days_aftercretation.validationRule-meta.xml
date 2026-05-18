@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>within90days_aftercretation</fullName>
+    <active>false</active>
+    <description>E_PA_DEV-452 【設定・改修要望】見積レコードの｢有効期限｣の値を制限したい(見積レコード作成日から90日以内に制限)
+※2024年8月～ 商談の新規既存が更新の場合は発動しない。</description>
+    <errorConditionFormula>ExpirationDate &gt; DATEVALUE(CreatedDate + 90)  &amp;&amp; 
+ !ISPICKVAL(Opportunity.NewOrExist__c,  &apos;更新&apos;)</errorConditionFormula>
+    <errorDisplayField>ExpirationDate</errorDisplayField>
+    <errorMessage>商談の新規既存項目が&quot;更新&quot;以外 の場合、
+有効期限を見積レコードの作成日から90日以内に設定してください。</errorMessage>
+</ValidationRule>

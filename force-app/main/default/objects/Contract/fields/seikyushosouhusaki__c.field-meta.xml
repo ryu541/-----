@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>seikyushosouhusaki__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>請求書送付先（契約）</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>契約 (請求書送付先)</relationshipLabel>
+    <relationshipName>contract3JVW</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

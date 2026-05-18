@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tour__c</fullName>
+    <inlineHelpText>決裁権者に対してオフィスツアーを実施できているかを記入。</inlineHelpText>
+    <label>Tour</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>実施済</fullName>
+                <default>false</default>
+                <label>実施済</label>
+            </value>
+            <value>
+                <fullName>未実施</fullName>
+                <default>false</default>
+                <label>未実施</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

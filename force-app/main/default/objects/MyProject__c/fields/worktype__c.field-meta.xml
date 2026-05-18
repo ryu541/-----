@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>worktype__c</fullName>
+    <label>作業種別</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>category__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>資計: 機能追加</fullName>
+                <default>false</default>
+                <label>資計: 機能追加</label>
+            </value>
+            <value>
+                <fullName>資計: 機能改善</fullName>
+                <default>false</default>
+                <label>資計: 機能改善</label>
+            </value>
+            <value>
+                <fullName>資計: 品質保証 (保守)</fullName>
+                <default>false</default>
+                <label>資計: 品質保証 (保守)</label>
+            </value>
+            <value>
+                <fullName>資計: 開発生産性向上</fullName>
+                <default>false</default>
+                <label>資計: 開発生産性向上</label>
+            </value>
+            <value>
+                <fullName>資計：他 (開発にかかるミーティング等)</fullName>
+                <default>false</default>
+                <label>資計：他 (開発にかかるミーティング等)</label>
+            </value>
+            <value>
+                <fullName>非資: 他</fullName>
+                <default>false</default>
+                <label>非資: 他</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>資計: 機能追加</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>資計: 機能改善</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>資計: 品質保証 (保守)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>資計: 開発生産性向上</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>資計：他 (開発にかかるミーティング等)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>非資: 他</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

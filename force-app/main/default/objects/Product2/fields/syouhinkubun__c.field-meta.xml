@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>syouhinkubun__c</fullName>
+    <inlineHelpText>商談フロー発動用</inlineHelpText>
+    <label>承認区分</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>オンプレライセンス</fullName>
+                <default>false</default>
+                <label>オンプレライセンス</label>
+            </value>
+            <value>
+                <fullName>フロー物販</fullName>
+                <default>false</default>
+                <label>フロー物販</label>
+            </value>
+            <value>
+                <fullName>フロー構築作業</fullName>
+                <default>false</default>
+                <label>フロー構築作業</label>
+            </value>
+            <value>
+                <fullName>PA PEOPLE名刺</fullName>
+                <default>false</default>
+                <label>PA PEOPLE名刺</label>
+            </value>
+            <value>
+                <fullName>SFDC名刺（ランスケ）</fullName>
+                <default>false</default>
+                <label>SFDC名刺（ランスケ）</label>
+            </value>
+            <value>
+                <fullName>フローその他</fullName>
+                <default>false</default>
+                <label>フローその他</label>
+            </value>
+            <value>
+                <fullName>PA PEOPLE</fullName>
+                <default>false</default>
+                <label>PA PEOPLE</label>
+            </value>
+            <value>
+                <fullName>OLP</fullName>
+                <default>false</default>
+                <label>OLP</label>
+            </value>
+            <value>
+                <fullName>COM PA PEOPLE</fullName>
+                <default>false</default>
+                <label>COM PA PEOPLE</label>
+            </value>
+            <value>
+                <fullName>PAP4SF</fullName>
+                <default>false</default>
+                <label>PAP4SF</label>
+            </value>
+            <value>
+                <fullName>オンプレ保守</fullName>
+                <default>false</default>
+                <label>オンプレ保守</label>
+            </value>
+            <value>
+                <fullName>保守管理費</fullName>
+                <default>false</default>
+                <label>保守管理費</label>
+            </value>
+            <value>
+                <fullName>ストックその他</fullName>
+                <default>false</default>
+                <label>ストックその他</label>
+            </value>
+            <value>
+                <fullName>ファシリティ工事　１</fullName>
+                <default>false</default>
+                <label>ファシリティ工事　１</label>
+            </value>
+            <value>
+                <fullName>ファシリティ物販　２</fullName>
+                <default>false</default>
+                <label>ファシリティ物販　２</label>
+            </value>
+            <value>
+                <fullName>ファシリティ保守　３</fullName>
+                <default>false</default>
+                <label>ファシリティ保守　３</label>
+            </value>
+            <value>
+                <fullName>Success assist</fullName>
+                <default>false</default>
+                <label>Success assist</label>
+            </value>
+            <value>
+                <fullName>WSS</fullName>
+                <default>false</default>
+                <label>WSS</label>
+            </value>
+            <value>
+                <fullName>WCS</fullName>
+                <default>false</default>
+                <label>WCS</label>
+            </value>
+            <value>
+                <fullName>マニュアル承認</fullName>
+                <default>false</default>
+                <label>マニュアル承認</label>
+            </value>
+            <value>
+                <fullName>固定価格</fullName>
+                <default>false</default>
+                <label>固定価格</label>
+            </value>
+            <value>
+                <fullName>PAP4SFオプション</fullName>
+                <default>false</default>
+                <label>PAP4SFオプション</label>
+            </value>
+            <value>
+                <fullName>マネージャー承認</fullName>
+                <default>false</default>
+                <label>マネージャー承認</label>
+            </value>
+            <value>
+                <fullName>イニシャル（PA PEOPLE）</fullName>
+                <default>false</default>
+                <label>イニシャル（PA PEOPLE）</label>
+            </value>
+            <value>
+                <fullName>営業支援チームFIX</fullName>
+                <default>false</default>
+                <label>営業支援チームFIX</label>
+            </value>
+            <value>
+                <fullName>原価承認</fullName>
+                <default>false</default>
+                <label>原価承認</label>
+            </value>
+            <value>
+                <fullName>承認プロセス不要</fullName>
+                <default>false</default>
+                <label>承認プロセス不要</label>
+            </value>
+            <value>
+                <fullName>イニシャル（PAP4SF）</fullName>
+                <default>false</default>
+                <label>イニシャル（PAP4SF）</label>
+            </value>
+            <value>
+                <fullName>PEOPLE Enterprise</fullName>
+                <default>false</default>
+                <label>PEOPLE Enterprise</label>
+            </value>
+            <value>
+                <fullName>LITイニシャル（初期費用）</fullName>
+                <default>false</default>
+                <label>LITイニシャル（初期費用）</label>
+            </value>
+            <value>
+                <fullName>LITイニシャル（変更費用）</fullName>
+                <default>false</default>
+                <label>LITイニシャル（変更費用）</label>
+            </value>
+            <value>
+                <fullName>新PAP</fullName>
+                <default>false</default>
+                <label>新PAP</label>
+            </value>
+            <value>
+                <fullName>STD/ADVイニシャル</fullName>
+                <default>false</default>
+                <label>STD/ADVイニシャル</label>
+            </value>
+            <value>
+                <fullName>新PAP導入支援</fullName>
+                <default>false</default>
+                <label>新PAP導入支援</label>
+            </value>
+            <value>
+                <fullName>新DISC</fullName>
+                <default>false</default>
+                <label>新DISC</label>
+            </value>
+            <value>
+                <fullName>PA PEOPLE名刺（レゴリス）</fullName>
+                <default>false</default>
+                <label>PA PEOPLE名刺（レゴリス）</label>
+            </value>
+            <value>
+                <fullName>SFDC名刺（レゴリス）</fullName>
+                <default>false</default>
+                <label>SFDC名刺（レゴリス）</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

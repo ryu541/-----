@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>tenantMultipleMQL_option</fullName>
+    <active>false</active>
+    <description>MQLオプション製品で
+テナントごとの製品が選択されている場合、オプション数量で2以上の場合エラー。</description>
+    <errorConditionFormula>IF(
+ OR(
+  ISPICKVAL(MQL_Option__c, &quot;アダプタＳ&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;アダプタＭ&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;アダプタＬ&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス S&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス M&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス L&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス PAPオプション S&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス PAPオプション M&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス PAPオプション L&quot;)
+ ),
+ MQL_OptionQuantity__c &gt;= 2,
+ false
+)</errorConditionFormula>
+    <errorMessage>オプション（MQL）でテナント単位の製品が選択されている場合、
+数量を2以上入力できません。</errorMessage>
+</ValidationRule>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CheckIsCreateInvoice</fullName>
+    <active>false</active>
+    <description>E_FY20_SF_REBOOT_PRJ-112 商談：『請求書データ作成』がS5でチェックをいれたあと☑はずれない、
+E_FY20_SF_REBOOT_PRJ-113 商談：S7未満のStageは☑できないようにしたい
+フェーズがStage7未満のときは請求書データ作成をONできない
+2024/12/23　フェーズがA～EまたはＳで未受注の場合にエラー発動するよう改修。</description>
+    <errorConditionFormula>IsCreateInvoice__c = true &amp;&amp;
+(CASE(StageName,
+&apos;A&apos;, 0,
+&apos;B&apos;, 0,
+&apos;C&apos;, 0,
+&apos;D&apos;, 0,
+&apos;E&apos;, 0,
+&apos;S&apos;,1,0) = 0 ||
+OpportunityApprovedFlag__c = false)</errorConditionFormula>
+    <errorMessage>フェーズがA～EまたはSで未受注の場合、請求書データ作成をONにできません</errorMessage>
+</ValidationRule>

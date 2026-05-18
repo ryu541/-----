@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Corporateflag__c</fullName>
+    <description>ロールがコーポレート統括配下の部署の場合チェックを付ける</description>
+    <formula>IF ( 
+OR(
+  CONTAINS(UserRole.Name, &apos;コーポレート統括&apos;),
+  CONTAINS(UserRole.Name, &apos;コーポレート本部&apos;),
+  CONTAINS(UserRole.Name, &apos;法務情報部&apos;),
+  CONTAINS(UserRole.Name, &apos;ITチーム&apos;),
+  CONTAINS(UserRole.Name, &apos;法務チーム&apos;),
+  CONTAINS(UserRole.Name, &apos;財務経理部&apos;),
+  CONTAINS(UserRole.Name, &apos;経営企画部&apos;),
+  CONTAINS(UserRole.Name, &apos;内部監査部&apos;),
+  CONTAINS(UserRole.Name, &apos;ヒューマンサクセス本部&apos;),
+  CONTAINS(UserRole.Name, &apos;ヒューマンキャピタル&apos;),
+  CONTAINS(UserRole.Name, &apos;ヘルスデベロップメント&apos;),
+  CONTAINS(UserRole.Name, &apos;ヒューマンリレーション&apos;),
+  CONTAINS(UserRole.Name, &apos;キャリアデベロップメント&apos;),
+  CONTAINS(UserRole.Name, &apos;コミュニケーションデザイン本部&apos;),
+  CONTAINS(UserRole.Name, &apos;ウェルビーイングデザイン部&apos;),
+  CONTAINS(UserRole.Name, &apos;コーポレートデザイン部&apos;),
+  CONTAINS(UserRole.Name, &apos;企画広報部&apos;)
+)
+,true,false)</formula>
+    <label>コーポレート統括フラグ</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

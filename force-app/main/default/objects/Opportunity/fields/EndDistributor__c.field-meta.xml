@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EndDistributor__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>取引先名(E/U)→商流①(旧END直前)→商流②→商流③→請求先　※複数社挟む商流の場合に入力、直商流の場合はブランク</inlineHelpText>
+    <label>商流①</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>商談 (商流①取引先)</relationshipLabel>
+    <relationshipName>AccountForEDs</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

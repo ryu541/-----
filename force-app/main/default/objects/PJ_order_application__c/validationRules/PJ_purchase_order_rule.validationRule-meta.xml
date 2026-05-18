@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PJ_purchase_order_rule</fullName>
+    <active>false</active>
+    <description>［★承認後発注担当者が発注する］にチェックが入っている場合、保存時に下記項目に未入力がある場合エラーとする。また、チェックを外した場合は保存時に下記項目が未入力であってもエラーとしない。</description>
+    <errorConditionFormula>AND(order_manager_check__c = True,
+OR(
+ISBLANK(hachusaki__c),
+ISBLANK(shiirehashukigenbi__c),
+ISBLANK(nouki__c),
+ISBLANK(syosai__c),
+ISBLANK(Purchaseorder_manager__c)))</errorConditionFormula>
+    <errorMessage>発注先、発注期限日、希望納期、納品先情報（住所・メールアドレスなど）、発注書送付先担当者名を入力してください。</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TrialPublishLinkForRenrakutoreru__c</fullName>
+    <externalId>false</externalId>
+    <formula>hyperlink(&apos;/&apos;&amp; TrialPublishTaskIdForRenrakutoreru__c , if( TrialPublishTaskIdForRenrakutoreru__c  &lt;&gt; null, &apos;活動を開く&apos;, &apos;&apos;) , &apos;_blank&apos;)</formula>
+    <inlineHelpText>対応する日付が入力されている場合のみリンクを表示</inlineHelpText>
+    <label>連絡とれるくんトライアル発行活動リンク</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

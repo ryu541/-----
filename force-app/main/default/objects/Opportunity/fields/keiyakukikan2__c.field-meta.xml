@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>keiyakukikan2__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(OR(
+AND(
+MONTH(ContractEndDate__c ) = MONTH( ContractStartDate__c ),DAY(ContractEndDate__c) &gt;= DAY(ContractStartDate__c)
+),
+AND(
+MONTH(ContractEndDate__c ) &lt;&gt; MONTH( ContractStartDate__c ),DAY(ContractEndDate__c) &gt;= DAY(ContractStartDate__c)
+)
+),
+(YEAR(ContractEndDate__c ) - YEAR( ContractStartDate__c )) * 12 + (MONTH(ContractEndDate__c ) - MONTH( ContractStartDate__c ) + 1)
+,
+(YEAR(ContractEndDate__c ) - YEAR( ContractStartDate__c )) * 12 + (MONTH(ContractEndDate__c ) - MONTH( ContractStartDate__c ) )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>■契約期間（月）</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

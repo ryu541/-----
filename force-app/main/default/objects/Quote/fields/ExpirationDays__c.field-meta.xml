@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ExpirationDays__c</fullName>
+    <description>E_FY20_SF_REBOOT_PRJ-109 見積：有効期限は必須項目にデフォルトで作成時の30日後（固定）</description>
+    <label>有効期限の日数</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>30日後</fullName>
+                <default>true</default>
+                <label>30日後</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

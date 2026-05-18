@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TrialInChargePerson__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>連絡とれるくんのトライアルサイトから商談作成された場合に自動的にセットされる</inlineHelpText>
+    <label>トライアル担当者</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>商談 (トライアル担当者)</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

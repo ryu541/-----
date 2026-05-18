@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Todocompactlayout</fullName>
+    <fields>ActivityDate</fields>
+    <fields>CS_ActType__c</fields>
+    <fields>SaleActivity__c</fields>
+    <label>Todoコンパクトレイアウト</label>
+</CompactLayout>

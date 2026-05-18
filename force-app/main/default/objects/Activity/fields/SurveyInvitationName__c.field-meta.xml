@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SurveyInvitationName__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>アンケートを送信した場合のみ自動的に埋まる</inlineHelpText>
+    <label>招待したアンケート</label>
+    <referenceTo>SurveyInvitation</referenceTo>
+    <relationshipLabel>活動</relationshipLabel>
+    <relationshipName>Tasks</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

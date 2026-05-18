@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OptionalFunction1__c</fullName>
+    <label>オプション機能①</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>EntraID連携</fullName>
+                <default>false</default>
+                <label>EntraID連携</label>
+            </value>
+            <value>
+                <fullName>Smart PBX連携</fullName>
+                <default>false</default>
+                <label>Smart PBX連携</label>
+            </value>
+            <value>
+                <fullName>PLACE(CMX)</fullName>
+                <default>false</default>
+                <label>PLACE(CMX)</label>
+            </value>
+            <value>
+                <fullName>PLACE(Meraki)</fullName>
+                <default>false</default>
+                <label>PLACE(Meraki)</label>
+            </value>
+            <value>
+                <fullName>PLACE(ExBeacon)</fullName>
+                <default>false</default>
+                <label>PLACE(ExBeacon)</label>
+            </value>
+            <value>
+                <fullName>PLACE(ArubaCentral)</fullName>
+                <default>false</default>
+                <label>PLACE(ArubaCentral)</label>
+            </value>
+            <value>
+                <fullName>PLACE(ArubaAirwave)</fullName>
+                <default>false</default>
+                <label>PLACE(ArubaAirwave)</label>
+            </value>
+            <value>
+                <fullName>PA API</fullName>
+                <default>false</default>
+                <label>PA API</label>
+            </value>
+            <value>
+                <fullName>自動データインポート</fullName>
+                <default>false</default>
+                <label>自動データインポート</label>
+            </value>
+            <value>
+                <fullName>安否連携（基本）</fullName>
+                <default>false</default>
+                <label>安否連携（基本）</label>
+            </value>
+            <value>
+                <fullName>安否連携（登録限定）</fullName>
+                <default>false</default>
+                <label>安否連携（登録限定）</label>
+            </value>
+            <value>
+                <fullName>Webex Calling</fullName>
+                <default>false</default>
+                <label>Webex Calling</label>
+            </value>
+            <value>
+                <fullName>企業統合オプション</fullName>
+                <default>false</default>
+                <label>企業統合オプション</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI CLIENT</fullName>
+                <default>false</default>
+                <label>PHONE APPLI CLIENT</label>
+            </value>
+            <value>
+                <fullName>PLACE(Juniper Mist)</fullName>
+                <default>false</default>
+                <label>PLACE(Juniper Mist)</label>
+            </value>
+            <value>
+                <fullName>PLACE(Things Cloud)</fullName>
+                <default>false</default>
+                <label>PLACE(Things Cloud)</label>
+            </value>
+            <value>
+                <fullName>PLACE(Beacapp)</fullName>
+                <default>false</default>
+                <label>PLACE(Beacapp)</label>
+            </value>
+            <value>
+                <fullName>Bot</fullName>
+                <default>false</default>
+                <label>Bot</label>
+            </value>
+            <value>
+                <fullName>PLACE(Cisco Spaces)</fullName>
+                <default>false</default>
+                <label>PLACE(Cisco Spaces)</label>
+            </value>
+            <value>
+                <fullName>セキュリティオプション</fullName>
+                <default>false</default>
+                <label>セキュリティオプション</label>
+            </value>
+            <value>
+                <fullName>salesforce連携オプションS</fullName>
+                <default>false</default>
+                <label>salesforce連携オプションS</label>
+            </value>
+            <value>
+                <fullName>salesforce連携オプションM</fullName>
+                <default>false</default>
+                <label>salesforce連携オプションM</label>
+            </value>
+            <value>
+                <fullName>salesforce連携オプションL</fullName>
+                <default>false</default>
+                <label>salesforce連携オプションL</label>
+            </value>
+            <value>
+                <fullName>PLACE(位置情報API)</fullName>
+                <default>false</default>
+                <label>PLACE(位置情報API)</label>
+            </value>
+            <value>
+                <fullName>PA 1on1</fullName>
+                <default>false</default>
+                <label>PA 1on1</label>
+            </value>
+            <value>
+                <fullName>ManejaS</fullName>
+                <default>false</default>
+                <label>ManejaS</label>
+            </value>
+            <value>
+                <fullName>MS共有デバイスモード</fullName>
+                <default>false</default>
+                <label>MS共有デバイスモード</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

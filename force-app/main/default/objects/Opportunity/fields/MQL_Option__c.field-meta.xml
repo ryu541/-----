@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MQL_Option__c</fullName>
+    <label>オプション（MQL）</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>アダプタＳ</fullName>
+                <default>false</default>
+                <label>アダプタＳ</label>
+            </value>
+            <value>
+                <fullName>アダプタＭ</fullName>
+                <default>false</default>
+                <label>アダプタＭ</label>
+            </value>
+            <value>
+                <fullName>アダプタＬ</fullName>
+                <default>false</default>
+                <label>アダプタＬ</label>
+            </value>
+            <value>
+                <fullName>安否確認</fullName>
+                <default>false</default>
+                <label>安否確認</label>
+            </value>
+            <value>
+                <fullName>トーク</fullName>
+                <default>false</default>
+                <label>トーク</label>
+            </value>
+            <value>
+                <fullName>セキュリティオプション</fullName>
+                <default>false</default>
+                <label>セキュリティオプション</label>
+            </value>
+            <value>
+                <fullName>登録限定ユーザ</fullName>
+                <default>false</default>
+                <label>登録限定ユーザ</label>
+            </value>
+            <value>
+                <fullName>Entra ID連携</fullName>
+                <default>false</default>
+                <label>Entra ID連携</label>
+            </value>
+            <value>
+                <fullName>Webex Calling連携</fullName>
+                <default>false</default>
+                <label>Webex Calling連携</label>
+            </value>
+            <value>
+                <fullName>マネジャス S</fullName>
+                <default>false</default>
+                <label>マネジャス S</label>
+            </value>
+            <value>
+                <fullName>マネジャス M</fullName>
+                <default>false</default>
+                <label>マネジャス M</label>
+            </value>
+            <value>
+                <fullName>マネジャス L</fullName>
+                <default>false</default>
+                <label>マネジャス L</label>
+            </value>
+            <value>
+                <fullName>マネジャス エンタープライズ</fullName>
+                <default>false</default>
+                <label>マネジャス エンタープライズ</label>
+            </value>
+            <value>
+                <fullName>マネジャス PAPオプション S</fullName>
+                <default>false</default>
+                <label>マネジャス PAPオプション S</label>
+            </value>
+            <value>
+                <fullName>マネジャス PAPオプション M</fullName>
+                <default>false</default>
+                <label>マネジャス PAPオプション M</label>
+            </value>
+            <value>
+                <fullName>マネジャス PAPオプション L</fullName>
+                <default>false</default>
+                <label>マネジャス PAPオプション L</label>
+            </value>
+            <value>
+                <fullName>マネジャス PAPオプション エンタープライズ</fullName>
+                <default>false</default>
+                <label>マネジャス PAPオプション エンタープライズ</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

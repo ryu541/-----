@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PJ_Order_ManualLink__c</fullName>
+    <defaultValue>&quot;https://phoneappli.sharepoint.com/:p:/r/sites/kanribu/kanribu/_layouts/15/Doc.aspx?sourcedoc=%7B9c747023-e2be-4cef-a092-aa035ebc4c38%7D&amp;csf=1&amp;web=1&amp;e=gJIWsV&quot;</defaultValue>
+    <description>稟議（稟議書）・PJ発注申請に注文書の作成の注意点をまとめたもの</description>
+    <label>マニュアルリンク</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Url</type>
+</CustomField>

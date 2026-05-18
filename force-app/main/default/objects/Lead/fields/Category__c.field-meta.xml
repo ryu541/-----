@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <label>対象サービス</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>連絡とれるくん</fullName>
+                <default>false</default>
+                <label>連絡とれるくん</label>
+            </value>
+            <value>
+                <fullName>お客様わかるくん</fullName>
+                <default>false</default>
+                <label>お客様わかるくん</label>
+            </value>
+            <value>
+                <fullName>居場所わかるくん</fullName>
+                <default>false</default>
+                <label>居場所わかるくん</label>
+            </value>
+            <value>
+                <fullName>働き方かえるくん</fullName>
+                <default>false</default>
+                <label>働き方かえるくん</label>
+            </value>
+            <value>
+                <fullName>Phone Appli for Salesforce</fullName>
+                <default>false</default>
+                <label>PhoneAppli for Salesforce</label>
+            </value>
+            <value>
+                <fullName>Vision Go</fullName>
+                <default>false</default>
+                <label>Vision Go</label>
+            </value>
+            <value>
+                <fullName>Thanks Go</fullName>
+                <default>false</default>
+                <label>Thanks Go</label>
+            </value>
+            <value>
+                <fullName>CiRQLE</fullName>
+                <default>false</default>
+                <label>CiRQLE</label>
+            </value>
+            <value>
+                <fullName>会議革新プログラム</fullName>
+                <default>false</default>
+                <label>会議革新プログラム</label>
+            </value>
+            <value>
+                <fullName>コラボレーティブIoT</fullName>
+                <default>false</default>
+                <label>コラボレーティブIoT</label>
+            </value>
+            <value>
+                <fullName>Cisco Spark</fullName>
+                <default>false</default>
+                <label>Cisco Webex</label>
+            </value>
+            <value>
+                <fullName>その他製品</fullName>
+                <default>false</default>
+                <label>その他製品</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

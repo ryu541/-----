@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Input_rules_at_case_closing</fullName>
+    <active>false</active>
+    <description>E_PA_DEV-574 【設定・改修要望】ケースオブジェクトの入力規則設定依頼</description>
+    <errorConditionFormula>IF ( 
+	AND( RecordType.Name = &quot;クラウド&quot;,
+		ISPICKVAL(Status , &quot;Close&quot;)
+	),
+	IF (
+		OR( 
+			ISBLANK(summary__c),
+			ISBLANK(TEXT(CLCS_Terminaltype__c)),
+			ISBLANK(TEXT(CS_function1__c)),
+			ISBLANK(TEXT(CS_function2__c)),
+			ISBLANK(TEXT(CS_function3__c)),
+			ISBLANK(TEXT(Cause_Type__c)),
+			ISBLANK(TEXT(Cause_Type2__c)),
+			ISBLANK(workaround__c)
+			),
+			true,
+			false
+		),
+	false
+	)</errorConditionFormula>
+    <errorMessage>Close時は、機器種別、サマリ、機能、原因区分、対処方法の全項目の入力が必須です。</errorMessage>
+</ValidationRule>

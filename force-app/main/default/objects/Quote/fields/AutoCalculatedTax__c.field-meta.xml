@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AutoCalculatedTax__c</fullName>
+    <description>E_FY20_SF_REBOOT_PRJ-187 [連絡とれるくん見積書]　デフォルト消費税10%加算するよう設定お願いします　@Sandbox: sfedev
+RTKQuoteRaunding
+0;四捨五入
+1:切り上げ
+2:切り捨て</description>
+    <formula>CASE($Label.RTKQuoteRaunding,
+					&apos;0&apos;, ROUND(SubtotalPeriod__c * VALUE($Label.RTKQuoteTaxRate), 0),
+					&apos;1&apos;, CEILING(SubtotalPeriod__c * VALUE($Label.RTKQuoteTaxRate)),
+					&apos;2&apos;, FLOOR(SubtotalPeriod__c * VALUE($Label.RTKQuoteTaxRate)),
+					ROUND(SubtotalPeriod__c * VALUE($Label.RTKQuoteTaxRate), 0))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>消費税(自動計算)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

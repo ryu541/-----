@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>product__c</fullName>
+    <label>対象プロダクト</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>category__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PEOPLE</fullName>
+                <default>false</default>
+                <label>PEOPLE</label>
+            </value>
+            <value>
+                <fullName>OLP</fullName>
+                <default>false</default>
+                <label>OLP</label>
+            </value>
+            <value>
+                <fullName>THANKS</fullName>
+                <default>false</default>
+                <label>THANKS</label>
+            </value>
+            <value>
+                <fullName>PLACE</fullName>
+                <default>false</default>
+                <label>PLACE</label>
+            </value>
+            <value>
+                <fullName>1on1 ツール</fullName>
+                <default>false</default>
+                <label>1on1 ツール</label>
+            </value>
+            <value>
+                <fullName>LINER W</fullName>
+                <default>false</default>
+                <label>LINER W</label>
+            </value>
+            <value>
+                <fullName>Salesforce 関連プロダクト</fullName>
+                <default>false</default>
+                <label>Salesforce 関連プロダクト</label>
+            </value>
+            <value>
+                <fullName>ManejaS</fullName>
+                <default>false</default>
+                <label>ManejaS</label>
+            </value>
+            <value>
+                <fullName>PA座席予約</fullName>
+                <default>false</default>
+                <label>PA座席予約</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>PEOPLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>OLP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>THANKS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>PLACE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>1on1 ツール</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>LINER W</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>Salesforce 関連プロダクト</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>ManejaS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>PA座席予約</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>開発個別</controllingFieldValue>
+            <valueName>その他</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

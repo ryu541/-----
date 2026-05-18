@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field2__c</fullName>
+    <inlineHelpText>ログインアクセス許可いただけない企業様もいらっしゃるのでトライアル時に確認する必要あり。</inlineHelpText>
+    <label>システム管理者のログインアクセス付与は可能でしょうか。</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>はい</fullName>
+                <default>false</default>
+                <label>はい</label>
+            </value>
+            <value>
+                <fullName>いいえ</fullName>
+                <default>false</default>
+                <label>いいえ</label>
+            </value>
+            <value>
+                <fullName>不明</fullName>
+                <default>false</default>
+                <label>不明</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

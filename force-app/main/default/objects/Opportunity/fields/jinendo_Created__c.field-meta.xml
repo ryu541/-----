@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>jinendo_Created__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>E_PA_DEV-443 【設定・改修要望】自動作成商談に商談商品を引き継ぎしたい
+末武作成</description>
+    <label>次年度商談レコード作成済みフラグ</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

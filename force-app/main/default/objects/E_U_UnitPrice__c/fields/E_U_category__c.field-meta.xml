@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>E_U_category__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <label>E/U最低価格カテゴリ</label>
+    <referenceTo>E_U_category__c</referenceTo>
+    <relationshipLabel>E/U最低価格単価</relationshipLabel>
+    <relationshipName>E_U</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

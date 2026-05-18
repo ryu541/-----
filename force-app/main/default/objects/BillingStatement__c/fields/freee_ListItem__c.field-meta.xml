@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>freee_ListItem__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>基本的に操作しないでください。</inlineHelpText>
+    <label>商談商品(freee振替)</label>
+    <referenceTo>OpportunityLineItem</referenceTo>
+    <relationshipLabel>請求明細</relationshipLabel>
+    <relationshipName>freee_ListItem</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

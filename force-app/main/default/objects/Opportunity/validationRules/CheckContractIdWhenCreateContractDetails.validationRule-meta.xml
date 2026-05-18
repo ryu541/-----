@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CheckContractIdWhenCreateContractDetails</fullName>
+    <active>false</active>
+    <description>E_FY20_SF_REBOOT_PRJ-179 商談項目「契約」の入力規則の変更依頼</description>
+    <errorConditionFormula>IsCreateContractDetails__c &amp;&amp; ISBLANK(ContractId)</errorConditionFormula>
+    <errorMessage>商談項目「契約」を入力してください</errorMessage>
+</ValidationRule>

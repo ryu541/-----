@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CheckNoFeeCategory</fullName>
+    <active>false</active>
+    <description>種別を「無償」で選択した場合は「無償カテゴリ」は必須とする</description>
+    <errorConditionFormula>if(and( ispickval( Type__c , &apos;無償&apos; ), ispickval( NoFeeCategory__c, &apos;&apos; ))
+, true
+, false )</errorConditionFormula>
+    <errorMessage>種別が「無償」の場合は無償カテゴリを必ず選択してください</errorMessage>
+</ValidationRule>

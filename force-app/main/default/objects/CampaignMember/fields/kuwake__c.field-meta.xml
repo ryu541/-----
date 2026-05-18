@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>kuwake__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF ( 
+ 	OR( employees__c = 0, 
+ 		ISBLANK(employees__c)
+ 		) ,
+ 			&quot;従業員数未入力&quot;, 
+ 			IF (employees__c &gt;= 1000,
+				&quot;A.1000人以上(1000～)&quot;,  
+				IF (employees__c &gt;= 100, 
+					&quot;B.100人以上1000人未満(100～999)&quot;, 
+					&quot;C.100人未満(1~99)&quot;
+					) 
+				)
+	)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>・従業員数　区分け</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

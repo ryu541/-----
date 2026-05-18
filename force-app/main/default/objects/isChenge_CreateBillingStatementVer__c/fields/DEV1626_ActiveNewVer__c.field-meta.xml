@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DEV1626_ActiveNewVer__c</fullName>
+    <defaultValue>false</defaultValue>
+    <label>【DEV-1626】新規処理有効化</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PhaseValue__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE( StageName , 
+		&quot;Stage1&quot;, 1, 
+		&quot;Stage2&quot;, 2,
+		&quot;Stage3&quot;, 3,
+		&quot;Stage4&quot;, 4,
+		&quot;Stage5&quot;, 5,
+		&quot;Stage6&quot;, 6,
+		&quot;Stage7&quot;, 7,
+		&quot;Stage8&quot;, 8,
+		&quot;Stage9&quot;, 9,
+		&quot;Dead: No Decision&quot;,0,
+		&quot;Dead: Lost&quot;, 0,
+		&quot;Dead: No Oppotunity&quot;, 0,
+		&quot;目標管理&quot;, 0,
+	10	
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>◆【数式】フェーズ（値)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TheTotalQuantity2__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>E_PA_DEV-357　末武対応</description>
+    <externalId>false</externalId>
+    <inlineHelpText>課金ID数（契約明細合計値）</inlineHelpText>
+    <label>PAP基本利用ユーザ課金対象ID合計数</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

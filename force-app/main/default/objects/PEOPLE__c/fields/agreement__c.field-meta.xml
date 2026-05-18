@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>agreement__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>申請前にレポートラインのマネージャーと申請内容についての承諾を取得してください。</inlineHelpText>
+    <label>マネージャーとは合意済ですか？</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

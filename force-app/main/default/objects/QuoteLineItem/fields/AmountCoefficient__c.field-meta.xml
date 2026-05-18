@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AmountCoefficient__c</fullName>
+    <description>契約期間を各種金額に乗算する目的で使用する。商談商品の区分がサブスクリプションの場合は契約月数、その他は1が乗算される。</description>
+    <externalId>false</externalId>
+    <formula>IF( OpportunityLineItem.Class__c= &apos;サブスクリプション&apos; , ContractPeriod__c, 1 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>契約期間を各種金額に乗算する目的で使用する。商談商品の区分がサブスクリプションの場合は契約月数、その他は1が乗算される。</inlineHelpText>
+    <label>金額係数</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

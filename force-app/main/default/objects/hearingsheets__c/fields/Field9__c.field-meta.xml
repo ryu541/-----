@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field9__c</fullName>
+    <label>既存の名刺管理ツールはご利用ですか？</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sansan</fullName>
+                <default>false</default>
+                <label>Sansan</label>
+            </value>
+            <value>
+                <fullName>Smartvisca</fullName>
+                <default>false</default>
+                <label>Smartvisca</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+            <value>
+                <fullName>既存ツールなし</fullName>
+                <default>false</default>
+                <label>既存ツールなし</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

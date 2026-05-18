@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>REPORT_D_date__c</fullName>
+    <description>Pardotの同名項目との連携項目</description>
+    <inlineHelpText>Pardotの同名項目との連携項目</inlineHelpText>
+    <label>【レポート】ステージDになった日</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Date</type>
+</CustomField>

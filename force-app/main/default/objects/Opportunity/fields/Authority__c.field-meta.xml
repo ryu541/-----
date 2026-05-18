@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Authority__c</fullName>
+    <inlineHelpText>決裁権者に会えているかどうかを入力。</inlineHelpText>
+    <label>Authority</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>未確認</fullName>
+                <default>false</default>
+                <label>未確認</label>
+            </value>
+            <value>
+                <fullName>面会済</fullName>
+                <default>false</default>
+                <label>面会済</label>
+            </value>
+            <value>
+                <fullName>特定済</fullName>
+                <default>false</default>
+                <label>特定済</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

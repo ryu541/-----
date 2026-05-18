@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ThisTimeContact__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>今回のコンタクト先</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>商談</relationshipLabel>
+    <relationshipName>ContactForTTs</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

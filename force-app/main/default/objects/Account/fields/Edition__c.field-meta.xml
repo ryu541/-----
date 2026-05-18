@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edition__c</fullName>
+    <label>Salesforce使用組織エディション</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Unlimited / Performance</fullName>
+                <default>false</default>
+                <label>Unlimited / Performance</label>
+            </value>
+            <value>
+                <fullName>Enterprise</fullName>
+                <default>false</default>
+                <label>Enterprise</label>
+            </value>
+            <value>
+                <fullName>Professional</fullName>
+                <default>false</default>
+                <label>Professional</label>
+            </value>
+            <value>
+                <fullName>その他（Enterprise以上）</fullName>
+                <default>false</default>
+                <label>その他（Enterprise以上）</label>
+            </value>
+            <value>
+                <fullName>その他（Enterprise未満）</fullName>
+                <default>false</default>
+                <label>その他（Enterprise未満）</label>
+            </value>
+            <value>
+                <fullName>不明</fullName>
+                <default>false</default>
+                <label>不明</label>
+            </value>
+            <value>
+                <fullName>未使用</fullName>
+                <default>false</default>
+                <label>未使用</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

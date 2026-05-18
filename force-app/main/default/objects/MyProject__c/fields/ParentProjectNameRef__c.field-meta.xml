@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ParentProjectNameRef__c</fullName>
+    <description>親プロジェクトが指定されていれば、親プロジェクトの名前を、そうでない場合はそのプロジェクトの名前を表示する</description>
+    <externalId>false</externalId>
+    <formula>if(not(isblank( ParentProject__c ))
+, ParentProject__r.Name 
+, Name 
+)</formula>
+    <label>.親プロジェクト名</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

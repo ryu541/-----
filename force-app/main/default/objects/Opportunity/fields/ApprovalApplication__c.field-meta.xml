@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ApprovalApplication__c</fullName>
+    <formula>NOT(ISBLANK(TEXT(opp_OppPatternNum__c)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>承認申請のボタンを表示させるために以下の項目の入力・選択をする必要があります。2025/12/04修正
+商談パターン番号</inlineHelpText>
+    <label>【数式】承認申請ボタン</label>
+    <type>Checkbox</type>
+</CustomField>

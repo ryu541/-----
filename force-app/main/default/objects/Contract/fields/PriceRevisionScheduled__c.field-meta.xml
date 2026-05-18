@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PriceRevisionScheduled__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>段階的に価格改定する場合、最終単価になり次第チェックがはずれる</inlineHelpText>
+    <label>価格改定予定</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

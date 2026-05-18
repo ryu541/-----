@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QuestionnairePattern__c</fullName>
+    <label>アンケートパターン</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>通常　→　既存アンケートを送信</fullName>
+                <default>false</default>
+                <label>通常</label>
+            </value>
+            <value>
+                <fullName>CS質問あり　→　新規アンケートを送信</fullName>
+                <default>false</default>
+                <label>CS質問あり</label>
+            </value>
+            <value>
+                <fullName>未選択　→　アンケート送信処理を動かさない</fullName>
+                <default>false</default>
+                <label>未選択</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

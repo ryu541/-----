@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ToDo_SubjectEvacuation__c</fullName>
+    <description>https://phoneappli.backlog.jp/view/E_PA_DEV-1388
+上記課題の対応用
+
+関連先のレコードの情報を代入する項目</description>
+    <externalId>false</externalId>
+    <label>ToDoメール通知件名退避用項目</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

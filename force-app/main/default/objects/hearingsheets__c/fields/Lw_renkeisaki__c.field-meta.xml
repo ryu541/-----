@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lw_renkeisaki__c</fullName>
+    <label>LINE WORKSでのやりとりはsalesforceのどちらに連携を想定してい</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>（法人）取引先</fullName>
+                <default>false</default>
+                <label>（法人）取引先</label>
+            </value>
+            <value>
+                <fullName>（個人）取引先</fullName>
+                <default>false</default>
+                <label>（個人）取引先</label>
+            </value>
+            <value>
+                <fullName>リード</fullName>
+                <default>false</default>
+                <label>リード</label>
+            </value>
+            <value>
+                <fullName>不明</fullName>
+                <default>false</default>
+                <label>不明</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

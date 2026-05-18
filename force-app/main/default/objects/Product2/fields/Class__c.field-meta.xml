@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Class__c</fullName>
+    <inlineHelpText>商談金額算出用</inlineHelpText>
+    <label>区分</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>イニシャル</fullName>
+                <default>false</default>
+                <label>イニシャル</label>
+            </value>
+            <value>
+                <fullName>ライセンス</fullName>
+                <default>false</default>
+                <label>ライセンス</label>
+            </value>
+            <value>
+                <fullName>サブスクリプション</fullName>
+                <default>false</default>
+                <label>サブスクリプション</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

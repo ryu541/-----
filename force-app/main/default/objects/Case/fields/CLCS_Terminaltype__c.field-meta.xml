@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CLCS_Terminaltype__c</fullName>
+    <label>機器種別</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PCブラウザ</fullName>
+                <default>false</default>
+                <label>PCブラウザ</label>
+            </value>
+            <value>
+                <fullName>MS Teams</fullName>
+                <default>false</default>
+                <label>MS Teams</label>
+            </value>
+            <value>
+                <fullName>iPhone端末</fullName>
+                <default>false</default>
+                <label>iPhone端末</label>
+            </value>
+            <value>
+                <fullName>Android端末</fullName>
+                <default>false</default>
+                <label>Android端末</label>
+            </value>
+            <value>
+                <fullName>SPモードケータイ（ガラホ）</fullName>
+                <default>false</default>
+                <label>SPモードケータイ（ガラホ）</label>
+            </value>
+            <value>
+                <fullName>端末種別不明</fullName>
+                <default>false</default>
+                <label>端末種別不明</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

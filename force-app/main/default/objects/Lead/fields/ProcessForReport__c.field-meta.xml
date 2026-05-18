@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProcessForReport__c</fullName>
+    <description>Pardotプロスペクト項目「【レポート】プロセス」を反映するための項目
+編集はPardot側でのみ可能</description>
+    <inlineHelpText>Pardotプロスペクト項目「【レポート】プロセス」を反映するための項目
+編集はPardot側でのみ可能</inlineHelpText>
+    <label>【レポート】プロセス</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ステージA</fullName>
+                <default>false</default>
+                <label>ステージA</label>
+            </value>
+            <value>
+                <fullName>ステージB</fullName>
+                <default>false</default>
+                <label>ステージB</label>
+            </value>
+            <value>
+                <fullName>ステージC</fullName>
+                <default>false</default>
+                <label>ステージC</label>
+            </value>
+            <value>
+                <fullName>ステージD</fullName>
+                <default>false</default>
+                <label>ステージD</label>
+            </value>
+            <value>
+                <fullName>ステージE</fullName>
+                <default>false</default>
+                <label>ステージE</label>
+            </value>
+            <value>
+                <fullName>リサイクル</fullName>
+                <default>false</default>
+                <label>リサイクル</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

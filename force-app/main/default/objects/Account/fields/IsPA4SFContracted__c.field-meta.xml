@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsPA4SFContracted__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>紐付く契約データの状況が「契約中」「更新確認中」「契約見込み」の場合にチェックが自動的に入り、「契約終了」「解約」の場合にチェックが外れる</inlineHelpText>
+    <label>PA4SF契約中</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

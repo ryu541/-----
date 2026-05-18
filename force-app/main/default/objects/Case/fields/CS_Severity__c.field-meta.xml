@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CS_Severity__c</fullName>
+    <description>影響範囲、複数テナント影響からシビラリティを算出</description>
+    <externalId>false</externalId>
+    <formula>IF (
+   OR(TEXT(Scope_of_impact__c)  =&quot;確認中・不明&quot;, TEXT(Multiple_Impact__c) =&quot;確認中・不明&quot;) ,
+      &quot;確認中・不明&quot;, 
+
+         IF (
+            AND(TEXT(Scope_of_impact__c)  =&quot;テナント内の全ユーザ&quot;, TEXT(Multiple_Impact__c) =&quot;あり&quot;) ,
+               &quot;5&quot; ,
+
+                  IF (
+                     OR(
+                        AND(TEXT(Scope_of_impact__c)  =&quot;テナント内の複数ユーザ&quot;, TEXT(Multiple_Impact__c) =&quot;あり&quot;) , 
+                        AND(TEXT(Scope_of_impact__c)  =&quot;テナント内の全ユーザ&quot;, TEXT(Multiple_Impact__c) =&quot;なし&quot;)
+                     ) ,
+                     &quot;4&quot; ,
+
+
+                     IF (
+                        OR(
+                           AND(TEXT(Scope_of_impact__c)  =&quot;特定ユーザのみ&quot;, TEXT(Multiple_Impact__c) =&quot;あり&quot;) , 
+                           AND(TEXT(Scope_of_impact__c)  =&quot;テナント内の複数ユーザ&quot;, TEXT(Multiple_Impact__c) =&quot;なし&quot;)
+                        ) ,
+                        &quot;3&quot; ,
+
+
+                        IF (
+                              AND(TEXT(Scope_of_impact__c)  =&quot;特定ユーザのみ&quot;, TEXT(Multiple_Impact__c) =&quot;なし&quot;)  ,
+                           &quot;2&quot; ,
+
+&quot;1&quot;
+)))))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>影響範囲、複数テナント影響からシビラリティを算出しています。</inlineHelpText>
+    <label>CSシビラリティ</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

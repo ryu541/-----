@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PA_VISION_qa1__c</fullName>
+    <label>トライアルで主にどのようなことを確認されたいでしょうか。（PA VISION）</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>トライアルで主にどのようなことを確認されたいでしょうか。</fullName>
+                <default>false</default>
+                <label>トライアルで主にどのようなことを確認されたいでしょうか。</label>
+            </value>
+            <value>
+                <fullName>1on1でメンバーとのコミュニケーションの実施</fullName>
+                <default>false</default>
+                <label>1on1でメンバーとのコミュニケーションの実施</label>
+            </value>
+            <value>
+                <fullName>目標管理の一元化</fullName>
+                <default>false</default>
+                <label>目標管理の一元化</label>
+            </value>
+            <value>
+                <fullName>エクセル等で管理しているものをクラウド上で管理したい</fullName>
+                <default>false</default>
+                <label>エクセル等で管理しているものをクラウド上で管理したい</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

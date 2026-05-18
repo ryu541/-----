@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LicenseSalesMon__c</fullName>
+    <description>元「ライセンス売上（月額）」
+
+2025/4/11項目名変更（ITチーム末武）</description>
+    <inlineHelpText>商談商品の区分が「ライセンス」のものを積み上げた金額</inlineHelpText>
+    <label>MRR</label>
+    <summarizedField>OpportunityLineItem.TotalPriceMonthly__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Class__c</field>
+        <operation>equals</operation>
+        <value>ライセンス,サブスクリプション</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.IsNotMRR__c</field>
+        <operation>equals</operation>
+        <value>False</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <type>Summary</type>
+</CustomField>

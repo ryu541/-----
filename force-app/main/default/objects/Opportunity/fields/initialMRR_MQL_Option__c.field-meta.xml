@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>initialMRR_MQL_Option__c</fullName>
+    <description>裏処理用のため、削除NG</description>
+    <externalId>false</externalId>
+    <formula>CASE( 
+ TEXT(MQL_Option__c), 
+ &quot;アダプタＳ&quot;, 50000,
+ &quot;アダプタＭ&quot;, 100000, 
+ &quot;アダプタＬ&quot;, 150000, 
+ &quot;安否確認&quot;, 200,
+ &quot;トーク&quot;, 260,
+ &quot;セキュリティオプション&quot;, 200,
+ &quot;登録限定ユーザ&quot;, 130,
+ &quot;Entra ID連携&quot;, 200,
+ &quot;Webex Calling連携&quot;, 390,
+ &quot;マネジャス S&quot;, 50000,
+ &quot;マネジャス M&quot;, 80000,
+ &quot;マネジャス L&quot; , 180000,
+ &quot;マネジャス エンタープライズ&quot;, 600,
+ &quot;マネジャス PAPオプション S&quot;, 50000,
+ &quot;マネジャス PAPオプション M&quot;, 80000,
+ &quot;マネジャス PAPオプション L&quot;, 180000,
+ &quot;マネジャス PAPオプション エンタープライズ&quot;, 500,
+ 0
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>初期MRRオプション定価（裏処理用）</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

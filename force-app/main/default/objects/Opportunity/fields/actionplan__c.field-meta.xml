@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>actionplan__c</fullName>
+    <description>アクションプランのExcel
+E_PA_DEV-326で型変更</description>
+    <inlineHelpText>アクションプランのExcelのURLを貼り付ける</inlineHelpText>
+    <label>アクションプラン</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

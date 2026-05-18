@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount__c</fullName>
+    <description>E_FY20_SF_REBOOT_PRJ-118 請求：請求OBJの自動分割生成されるレコードの表示項目に金額をだしたい
+で追加
+請求明細の合計金額の集計値
+合計金額は数式項目のため積み上げ集計が利用できないのでトリガで設定する</description>
+    <inlineHelpText>請求明細の合計金額の集計値</inlineHelpText>
+    <label>金額</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

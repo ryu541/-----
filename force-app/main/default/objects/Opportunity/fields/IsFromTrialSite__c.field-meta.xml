@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsFromTrialSite__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>トライアルサイトからの流入の場合にチェック</description>
+    <inlineHelpText>トライアルサイトからの流入の場合にチェック</inlineHelpText>
+    <label>トライアルサイト流入</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

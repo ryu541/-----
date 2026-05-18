@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CaseType__c</fullName>
+    <inlineHelpText>クラウド製品毎の販売数・単価集計用</inlineHelpText>
+    <label>集計区分</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>(A)</fullName>
+                <default>false</default>
+                <label>(A)</label>
+            </value>
+            <value>
+                <fullName>PAP OP 安否</fullName>
+                <default>false</default>
+                <label>PAP OP 安否</label>
+            </value>
+            <value>
+                <fullName>PAP OP PBX</fullName>
+                <default>false</default>
+                <label>PAP OP PBX</label>
+            </value>
+            <value>
+                <fullName>PAP OP トーク</fullName>
+                <default>false</default>
+                <label>PAP OP トーク</label>
+            </value>
+            <value>
+                <fullName>OLP</fullName>
+                <default>false</default>
+                <label>OLP</label>
+            </value>
+            <value>
+                <fullName>OLP OP</fullName>
+                <default>false</default>
+                <label>OLP OP</label>
+            </value>
+            <value>
+                <fullName>PA CLIENT</fullName>
+                <default>false</default>
+                <label>PA CLIENT</label>
+            </value>
+            <value>
+                <fullName>PA LINER</fullName>
+                <default>false</default>
+                <label>PA LINER</label>
+            </value>
+            <value>
+                <fullName>PA PLACE</fullName>
+                <default>false</default>
+                <label>PA PLACE</label>
+            </value>
+            <value>
+                <fullName>PAP</fullName>
+                <default>false</default>
+                <label>PAP</label>
+            </value>
+            <value>
+                <fullName>PAP OP 専用環境</fullName>
+                <default>false</default>
+                <label>PAP OP 専用環境</label>
+            </value>
+            <value>
+                <fullName>PAP OP その他</fullName>
+                <default>false</default>
+                <label>PAP OP その他</label>
+            </value>
+            <value>
+                <fullName>PAP THANKS</fullName>
+                <default>false</default>
+                <label>PAP THANKS</label>
+            </value>
+            <value>
+                <fullName>SF PAP</fullName>
+                <default>false</default>
+                <label>SF PAP</label>
+            </value>
+            <value>
+                <fullName>SF PAP OP</fullName>
+                <default>false</default>
+                <label>SF PAP OP</label>
+            </value>
+            <value>
+                <fullName>SF THANKS</fullName>
+                <default>false</default>
+                <label>SF THANKS</label>
+            </value>
+            <value>
+                <fullName>SF VISION</fullName>
+                <default>false</default>
+                <label>SF VISION</label>
+            </value>
+            <value>
+                <fullName>SF その他</fullName>
+                <default>false</default>
+                <label>SF その他</label>
+            </value>
+            <value>
+                <fullName>WCS</fullName>
+                <default>false</default>
+                <label>WCS</label>
+            </value>
+            <value>
+                <fullName>WSS</fullName>
+                <default>false</default>
+                <label>WSS</label>
+            </value>
+            <value>
+                <fullName>SF PAP LINE WORKS</fullName>
+                <default>false</default>
+                <label>SF PAP LINE WORKS</label>
+            </value>
+            <value>
+                <fullName>PAP OP 登録限定</fullName>
+                <default>false</default>
+                <label>PAP OP 登録限定</label>
+            </value>
+            <value>
+                <fullName>PAP OP Azure AD連携</fullName>
+                <default>false</default>
+                <label>PAP OP Azure AD連携</label>
+            </value>
+            <value>
+                <fullName>PAP OP 社外電話帳件数追加</fullName>
+                <default>false</default>
+                <label>PAP OP 社外電話帳件数追加</label>
+            </value>
+            <value>
+                <fullName>PAP OP ユーザインポート</fullName>
+                <default>false</default>
+                <label>PAP OP ユーザインポート</label>
+            </value>
+            <value>
+                <fullName>PHONE APPLI PICS</fullName>
+                <default>false</default>
+                <label>PHONE APPLI PICS</label>
+            </value>
+            <value>
+                <fullName>PAP OP 企業統合</fullName>
+                <default>false</default>
+                <label>PAP OP 企業統合</label>
+            </value>
+            <value>
+                <fullName>新PAP ライト</fullName>
+                <default>false</default>
+                <label>新PAP ライト</label>
+            </value>
+            <value>
+                <fullName>新PAP スタンダード</fullName>
+                <default>false</default>
+                <label>新PAP スタンダード</label>
+            </value>
+            <value>
+                <fullName>新PAP アドバンス</fullName>
+                <default>false</default>
+                <label>新PAP アドバンス</label>
+            </value>
+            <value>
+                <fullName>新PAP 初期費用</fullName>
+                <default>false</default>
+                <label>新PAP 初期費用</label>
+            </value>
+            <value>
+                <fullName>新PAP 変更費用</fullName>
+                <default>false</default>
+                <label>新PAP 変更費用</label>
+            </value>
+            <value>
+                <fullName>新PAP 導入支援</fullName>
+                <default>false</default>
+                <label>新PAP 導入支援</label>
+            </value>
+            <value>
+                <fullName>新PAP OP 登録限定</fullName>
+                <default>false</default>
+                <label>新PAP OP 登録限定</label>
+            </value>
+            <value>
+                <fullName>新PAP THANKS</fullName>
+                <default>false</default>
+                <label>新PAP THANKS</label>
+            </value>
+            <value>
+                <fullName>新PAP PLACE</fullName>
+                <default>false</default>
+                <label>新PAP PLACE</label>
+            </value>
+            <value>
+                <fullName>新PAP OP セキュリティ</fullName>
+                <default>false</default>
+                <label>新PAP OP セキュリティ</label>
+            </value>
+            <value>
+                <fullName>新PAP OP MDMプロビジョニング</fullName>
+                <default>false</default>
+                <label>新PAP OP MDMプロビジョニング</label>
+            </value>
+            <value>
+                <fullName>新PAP OP AzureAD取り込み</fullName>
+                <default>false</default>
+                <label>新PAP OP AzureAD取り込み</label>
+            </value>
+            <value>
+                <fullName>新PAP OP 自動ユーザインポート</fullName>
+                <default>false</default>
+                <label>新PAP OP 自動ユーザインポート</label>
+            </value>
+            <value>
+                <fullName>新PAP OP 企業統合</fullName>
+                <default>false</default>
+                <label>新PAP OP 企業統合</label>
+            </value>
+            <value>
+                <fullName>新PAP OP PBX</fullName>
+                <default>false</default>
+                <label>新PAP OP PBX</label>
+            </value>
+            <value>
+                <fullName>新PAP OP トーク</fullName>
+                <default>false</default>
+                <label>新PAP OP トーク</label>
+            </value>
+            <value>
+                <fullName>新PAP OP Outlook連携</fullName>
+                <default>false</default>
+                <label>新PAP OP Outlook連携</label>
+            </value>
+            <value>
+                <fullName>新PAP 安否</fullName>
+                <default>false</default>
+                <label>新PAP 安否</label>
+            </value>
+            <value>
+                <fullName>新PAP アップグレード</fullName>
+                <default>false</default>
+                <label>新PAP アップグレード</label>
+            </value>
+            <value>
+                <fullName>新PAP CLIENT</fullName>
+                <default>false</default>
+                <label>新PAP CLIENT</label>
+            </value>
+            <value>
+                <fullName>新PAP OP 社外電話帳追加</fullName>
+                <default>false</default>
+                <label>新PAP OP 社外電話帳追加</label>
+            </value>
+            <value>
+                <fullName>新PAP その他イニシャル</fullName>
+                <default>false</default>
+                <label>新PAP その他イニシャル</label>
+            </value>
+            <value>
+                <fullName>新PAP OP 専用環境</fullName>
+                <default>false</default>
+                <label>新PAP OP 専用環境</label>
+            </value>
+            <value>
+                <fullName>新PAP スタンダード KDDI専売Webex Calling</fullName>
+                <default>false</default>
+                <label>新PAP スタンダード KDDI専売Webex Calling</label>
+            </value>
+            <value>
+                <fullName>新PAP タレマネ連携</fullName>
+                <default>false</default>
+                <label>新PAP タレマネ連携</label>
+            </value>
+            <value>
+                <fullName>マネジャス</fullName>
+                <default>false</default>
+                <label>マネジャス</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

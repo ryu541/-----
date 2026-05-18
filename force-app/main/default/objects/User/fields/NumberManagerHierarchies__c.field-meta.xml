@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NumberManagerHierarchies__c</fullName>
+    <description>2024/06/27:社長交代に伴う、数式の変更を実施。ITチーム末武にて対応。</description>
+    <externalId>false</externalId>
+    <formula>IF ( ManagerId =&quot;0051000000EwOnU&quot;, 
+	1,  
+	IF ( Manager.ManagerId =&quot;0051000000EwOnU&quot;, 
+		2, 
+		IF ( Manager.Manager.ManagerId =&quot;0051000000EwOnU&quot;, 
+			3, 
+			IF ( Manager.Manager.Manager.ManagerId=&quot;0051000000EwOnU&quot; , 
+				4, 
+				IF ( Manager.Manager.Manager.Manager.ManagerId  =&quot;0051000000EwOnU&quot;, 
+					5, 
+					0
+					) 
+				)	 
+			)
+		) 
+	)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>■マネージャ階層数</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

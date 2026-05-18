@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>loginkyoka__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>事象の調査にあたりお客様の環境へのアクセス許可を頂く場合がございます。
+事前に以下手順を行って頂けますと環境の調査が直ちに可能となります。
+
+1.画面右上一番右（自分が登録した写真等が表示されている丸印）をクリック
+2.「設定」をクリック
+3.左側メニューから、「私の個人設定」-「アカウントログインアクセスの許可」をクリック
+4.アクセス権限付与内にある、「株式会社PhoneAplliサポート」のアクセス期間を「1週間」に選択し、[保存]ボタン押下</inlineHelpText>
+    <label>ログインアクセス許可</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

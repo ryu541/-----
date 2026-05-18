@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Correspondence_contents__c</fullName>
+    <inlineHelpText>対応内容の詳細を記載してください。画像やリンクの追加も可能です。
+（例：自己紹介プレゼン、会社説明会参加、インターンシップ対応....）</inlineHelpText>
+    <label>対応内容</label>
+    <length>32768</length>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

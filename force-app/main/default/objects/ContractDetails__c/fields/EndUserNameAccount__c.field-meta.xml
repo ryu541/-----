@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EndUserNameAccount__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>エンドユーザ名</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>契約明細</relationshipLabel>
+    <relationshipName>EndUserNameAccountsQ5f</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ReceiptRemarks__c</fullName>
+    <description>https://phoneappli.backlog.jp/view/E_FY20_SF_REBOOT_PRJ-266#comment-130882987</description>
+    <label>検収書備考欄</label>
+    <length>131072</length>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

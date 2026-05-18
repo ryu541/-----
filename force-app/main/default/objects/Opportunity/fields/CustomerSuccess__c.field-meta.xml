@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CustomerSuccess__c</fullName>
+    <label>カスタマーグロース</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>柴本仁</fullName>
+                <default>false</default>
+                <label>柴本仁</label>
+            </value>
+            <value>
+                <fullName>阿部仁美</fullName>
+                <default>false</default>
+                <label>阿部仁美</label>
+            </value>
+            <value>
+                <fullName>巌 智行</fullName>
+                <default>false</default>
+                <label>巌 智行</label>
+            </value>
+            <value>
+                <fullName>中山 美幸</fullName>
+                <default>false</default>
+                <label>中山 美幸</label>
+            </value>
+            <value>
+                <fullName>玄永 菜々子</fullName>
+                <default>false</default>
+                <label>玄永 菜々子</label>
+            </value>
+            <value>
+                <fullName>塚田 紗都希</fullName>
+                <default>false</default>
+                <label>塚田 紗都希</label>
+            </value>
+            <value>
+                <fullName>陶山 美玖</fullName>
+                <default>false</default>
+                <label>陶山 美玖</label>
+            </value>
+            <value>
+                <fullName>伊藤 千尋</fullName>
+                <default>false</default>
+                <label>伊藤 千尋</label>
+            </value>
+            <value>
+                <fullName>渡邊 幸太郎</fullName>
+                <default>false</default>
+                <label>渡邊 幸太郎</label>
+            </value>
+            <value>
+                <fullName>廣瀬 大瑚</fullName>
+                <default>false</default>
+                <label>廣瀬 大瑚</label>
+            </value>
+            <value>
+                <fullName>渡邉 昭夫</fullName>
+                <default>false</default>
+                <label>渡邉 昭夫</label>
+            </value>
+            <value>
+                <fullName>伊藤 聖</fullName>
+                <default>false</default>
+                <label>伊藤 聖</label>
+            </value>
+            <value>
+                <fullName>國分 藍子</fullName>
+                <default>false</default>
+                <label>國分 藍子</label>
+            </value>
+            <value>
+                <fullName>小林 里紗</fullName>
+                <default>false</default>
+                <label>小林 里紗</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OfficeTourDate__c</fullName>
+    <inlineHelpText>オフィスツアーの活動登録時に自動的に埋まります</inlineHelpText>
+    <label>オフィスツアー実施日</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Date</type>
+</CustomField>

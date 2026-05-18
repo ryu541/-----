@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>opp_OppPatternNum__c</fullName>
+    <inlineHelpText>承認申請の前に、必ず「商談パターン番号」の値を選択してください。
+未選択の場合、承認申請ボタンは表示されません。</inlineHelpText>
+    <label>商談パターン番号</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1 新規</fullName>
+                <default>false</default>
+                <label>1 新規</label>
+            </value>
+            <value>
+                <fullName>2 追加　導入時同条件</fullName>
+                <default>false</default>
+                <label>2 追加　導入時同条件</label>
+            </value>
+            <value>
+                <fullName>3 追加　導入時と条件が異なる</fullName>
+                <default>false</default>
+                <label>3 追加　導入時と条件が異なる</label>
+            </value>
+            <value>
+                <fullName>4 更新　前年度同条件</fullName>
+                <default>false</default>
+                <label>4 更新　前年度同条件</label>
+            </value>
+            <value>
+                <fullName>5 更新　前年度と条件が異なる</fullName>
+                <default>false</default>
+                <label>5 更新　前年度と条件が異なる</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

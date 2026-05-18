@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AutoRenewalMail__c</fullName>
+    <description>営業支援チーム作成
+契約更新メールの自動送信制御項目</description>
+    <label>オート更新案内</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>直販（自動更新扱い）</fullName>
+                <default>false</default>
+                <label>直販（自動更新扱い）</label>
+            </value>
+            <value>
+                <fullName>直販(個別対応)</fullName>
+                <default>false</default>
+                <label>直販(個別対応)</label>
+            </value>
+            <value>
+                <fullName>パートナー</fullName>
+                <default>false</default>
+                <label>パートナー</label>
+            </value>
+            <value>
+                <fullName>SB</fullName>
+                <default>false</default>
+                <label>SB</label>
+            </value>
+            <value>
+                <fullName>RJ×SB C&amp;S</fullName>
+                <default>false</default>
+                <label>RJ×SB C&amp;S</label>
+            </value>
+            <value>
+                <fullName>PAP4SF</fullName>
+                <default>false</default>
+                <label>PAP4SF</label>
+            </value>
+            <value>
+                <fullName>手動</fullName>
+                <default>false</default>
+                <label>手動</label>
+            </value>
+            <value>
+                <fullName>更新案内不要</fullName>
+                <default>false</default>
+                <label>更新案内不要</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

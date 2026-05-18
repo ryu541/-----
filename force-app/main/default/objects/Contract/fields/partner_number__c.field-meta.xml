@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>partner_number__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>この項目に統一予定ですので、パートナー契約番号はこちらに登録お願いします。</inlineHelpText>
+    <label>パートナー契約番号</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

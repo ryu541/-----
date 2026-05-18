@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MRR100000_flag__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>https://phoneappli.backlog.jp/view/E_PA_DEV-1500
+ITチーム末武対応</description>
+    <label>■MRR10万円以上通知済み</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

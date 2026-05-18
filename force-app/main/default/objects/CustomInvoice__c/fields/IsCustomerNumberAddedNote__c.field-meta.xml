@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsCustomerNumberAddedNote__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>E_PA_DEV-594 【設定・改修要望】契約レコードにある顧客管理番号を請求レコードに反映したい
+https://phoneappli.backlog.jp/view/E_PA_DEV-594</description>
+    <label>契約番号備考欄追加済みフラグ</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

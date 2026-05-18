@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plan_MQL__c</fullName>
+    <description>MQL情報関連</description>
+    <label>プラン</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ライト</fullName>
+                <default>false</default>
+                <label>ライト</label>
+            </value>
+            <value>
+                <fullName>スタンダード（PLACE版）</fullName>
+                <default>false</default>
+                <label>スタンダード（PLACE版）</label>
+            </value>
+            <value>
+                <fullName>スタンダード（THANKS版）</fullName>
+                <default>false</default>
+                <label>スタンダード（THANKS版）</label>
+            </value>
+            <value>
+                <fullName>アドバンス</fullName>
+                <default>false</default>
+                <label>アドバンス</label>
+            </value>
+            <value>
+                <fullName>LINER W</fullName>
+                <default>false</default>
+                <label>LINER W</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

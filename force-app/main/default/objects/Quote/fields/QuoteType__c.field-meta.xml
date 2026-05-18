@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QuoteType__c</fullName>
+    <description>商談.種別[Type]=新規の時は1
+商談.種別[Type]=追加 or 更新の時は2
+それ以外は0
+SVF帳票項目出力制御のために追加
+ページレイアウトには表示しない想定</description>
+    <externalId>false</externalId>
+    <formula>Case(Opportunity.Type,
+ &quot;新規&quot;, 1,
+ &quot;追加&quot;, 2,
+ &quot;更新&quot;, 2,
+ 0
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>商談.種別[Type]=新規の時は1
+商談.種別[Type]=追加 or 更新の時は2
+それ以外は0
+SVF帳票項目出力制御のために追加
+ページレイアウトには表示しない想定</inlineHelpText>
+    <label>見積種別</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

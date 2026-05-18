@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>StageName</fullName>
+    <inlineHelpText>0:潜在的な課題、ターゲット顧客リスト
+■S：100% ①決定通知や契約の意思を頂いている状態 ②すでに部分受注しているものに付随する商談、■A：90% ①競合がなく、1社のみの状態 ②導入のための阻害要因をクリアしている状態、B：70% ①競合が絞り込まれ、かつ優位な状態 ②導入のための阻害要因を認識している状態、■C：50% ①決裁権者もしくはそれに相当する担当者への最終見積提案が完了 ②お客様の導入意思が強い ③予算確保済、■D：30% ①概算見積提案が完了 ②決裁権者もしくはそれに相当する影響力のある担当者への後続提案が可能な状態 ③お客様の導入意思有、■E：10% ①コンセプト提案を実施中​ ②継続提案が可能な状態</inlineHelpText>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackTrending>true</trackTrending>
+    <type>Picklist</type>
+</CustomField>

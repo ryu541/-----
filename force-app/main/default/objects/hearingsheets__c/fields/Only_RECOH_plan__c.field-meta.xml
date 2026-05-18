@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Only_RECOH_plan__c</fullName>
+    <defaultValue>&quot;・エンドユーザ担当者：★★様（メールアドレス）&quot;&amp;BR()&amp;
+&quot;・リコージャパン担当者：〇〇様（メールアドレス）&quot;&amp;BR()&amp;
+&quot;・その他：&quot;</defaultValue>
+    <label>リコージャパン有償プラン用</label>
+    <length>131072</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

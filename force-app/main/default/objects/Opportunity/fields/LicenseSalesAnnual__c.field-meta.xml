@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LicenseSalesAnnual__c</fullName>
+    <description>元「ライセンス売上（年額）」</description>
+    <formula>IF(
+    DemandPeriod__c = 0,
+    NULL,
+    IF(
+        NOT(ISBLANK(LicenseSalesAnnualCopy__c)) &amp;&amp; LicenseSalesAnnualCopy__c &gt; 0,
+        LicenseSalesAnnualCopy__c,
+        LicenseSalesMon__c * DemandPeriod__c
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>[ph1]MRRオブジェクトの積み上げ集計</inlineHelpText>
+    <label>ACV</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ApprovalDoc__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>稟議書</label>
+    <referenceTo>teamspirit__AtkApply__c</referenceTo>
+    <relationshipLabel>プロジェクト</relationshipLabel>
+    <relationshipName>Projects</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

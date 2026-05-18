@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field2__c</fullName>
+    <formula>Opportunity__r.CreatedDate =  CreatedDate</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>■商談作成日と同じ</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

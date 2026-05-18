@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PEOPLE_Introduce__c</fullName>
+    <label>PEOPLEを導入以前に利用していた、または併用しているツール</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>エクセルで管理</fullName>
+                <default>false</default>
+                <label>エクセルで管理</label>
+            </value>
+            <value>
+                <fullName>タレントマネジメントツール</fullName>
+                <default>false</default>
+                <label>タレントマネジメントツール</label>
+            </value>
+            <value>
+                <fullName>自社のポータルサイト</fullName>
+                <default>false</default>
+                <label>自社のポータルサイト</label>
+            </value>
+            <value>
+                <fullName>その他ツール</fullName>
+                <default>false</default>
+                <label>その他ツール</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

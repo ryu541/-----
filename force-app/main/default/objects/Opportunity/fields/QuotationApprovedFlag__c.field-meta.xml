@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QuotationApprovedFlag__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>商談に関連する見積が承認されている場合True</inlineHelpText>
+    <label>◆見積承認済みフラグ</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

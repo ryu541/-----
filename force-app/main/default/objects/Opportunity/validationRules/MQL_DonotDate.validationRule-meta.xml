@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MQL_DonotDate</fullName>
+    <active>false</active>
+    <description>初期MRRが1以上の場合、
+初期MRR登録日を必須入力にさせる内容。</description>
+    <errorConditionFormula>AND( 
+        initialMRR__c  &gt; 0 , 
+        ISBLANK( initialMRR_Date__c ) 
+     )</errorConditionFormula>
+    <errorMessage>初期MRRが1以上の場合、
+初期MRR登録日の入力は必須です。</errorMessage>
+</ValidationRule>

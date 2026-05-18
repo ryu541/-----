@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>venue__c</fullName>
+    <description>E_PA_DEV-1814 【設定・改修要望】Account Engagementのリストへキャンペーンメンバーの追加、Salesforceへフォームカスタム項目の追加</description>
+    <label>参加会場</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>現地会場：弊社本社オフィス「CaMP」※1社3名まで</fullName>
+                <default>false</default>
+                <label>現地会場：弊社本社オフィス「CaMP」※1社3名まで</label>
+            </value>
+            <value>
+                <fullName>オンライン（Microsoft Teams)</fullName>
+                <default>false</default>
+                <label>オンライン（Microsoft Teams)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

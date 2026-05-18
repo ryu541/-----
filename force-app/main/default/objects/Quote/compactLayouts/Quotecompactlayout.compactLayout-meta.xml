@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quotecompactlayout</fullName>
+    <fields>Quoteno__c</fields>
+    <fields>Name</fields>
+    <fields>Status__c</fields>
+    <fields>IsSyncing</fields>
+    <label>見積レイアウト20211214</label>
+</CompactLayout>

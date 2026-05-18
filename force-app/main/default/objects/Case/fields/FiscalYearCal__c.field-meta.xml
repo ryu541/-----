@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FiscalYearCal__c</fullName>
+    <description>ケースのオープン日の年度を設定
+・オープン日を日付に加工して、1～3月は年から1引いて前の年度にし、4月以降はその年度の年のテキストを返す</description>
+    <externalId>false</externalId>
+    <formula>text(
+    if(month( datevalue( CreatedDate ) ) &lt; 4, year( datevalue( CreatedDate ) )-1, year( datevalue( CreatedDate )))
+) &amp; &apos;年度&apos;</formula>
+    <label>.年度</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

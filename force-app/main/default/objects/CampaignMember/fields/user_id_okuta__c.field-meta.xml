@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>user_id_okuta__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>コミュニティクラウドのユーザIDを送信したかを管理するための項目です。</description>
+    <label>ユーザID送信済み</label>
+    <type>Checkbox</type>
+</CustomField>

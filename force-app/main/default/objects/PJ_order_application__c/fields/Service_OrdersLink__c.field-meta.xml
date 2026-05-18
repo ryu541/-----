@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_OrdersLink__c</fullName>
+    <description>https://pa-phoneappli.lightning.force.com/lightning/r/CHANNEL_ORDERS__Service_Order__c/&quot;&amp; kanrenshodan__r.Contract.LicenseURL__c  &amp;&quot;/view&quot;</description>
+    <externalId>false</externalId>
+    <formula>HYPERLINK(&quot;https://pa-phoneappli.lightning.force.com/lightning/r/CHANNEL_ORDERS__Service_Order__c/&quot;&amp; kanrenshodan__r.Contract.LicenseURL__c  &amp;&quot;/view&quot;,&quot;Service Orderへ&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>■Service OrdersLink</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

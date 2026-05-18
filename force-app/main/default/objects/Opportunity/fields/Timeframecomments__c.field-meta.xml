@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Timeframecomments__c</fullName>
+    <inlineHelpText>導入時期の確認が取れている場合、その理由や背景を記入する</inlineHelpText>
+    <label>Timeframeコメント</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>TextArea</type>
+</CustomField>

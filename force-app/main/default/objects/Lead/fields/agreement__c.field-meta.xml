@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>agreement__c</fullName>
+    <description>E_PA_DEV-958 【相談】西 イベントのリード流入のため</description>
+    <label>同意の許可</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>同意します</fullName>
+                <default>false</default>
+                <label>同意します</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SelectPossibilityInsideSupportDuring</fullName>
+    <active>false</active>
+    <errorConditionFormula>IF(
+    AND(
+        OR(
+            ISPICKVAL(StageName, &apos;導入先送り（マーケがフォロー）&apos;),
+            ISPICKVAL(StageName, &apos;競合負け&apos;),
+            ISPICKVAL(StageName, &apos;導入取りやめ&apos;),
+            ISPICKVAL(StageName, &apos;導入先送り（営業がフォロー）&apos;),
+            ISPICKVAL(StageName, &apos;取引停止&apos;)
+        ),
+        OR(
+            ISPICKVAL(NewOrExist__c, &apos;新規&apos;),
+            ISPICKVAL(NewOrExist__c, &apos;アップセル（ID追加）&apos;),
+            ISPICKVAL(NewOrExist__c, &apos;アップセル（プラン変更）&apos;),
+            ISPICKVAL(NewOrExist__c, &apos;アップセル（オプション追加）&apos;),
+            ISPICKVAL(NewOrExist__c, &apos;移行&apos;)
+        ),
+        OR(
+            ISPICKVAL(SegmentForBusiness__c, &apos;クラウド&apos;),
+            ISPICKVAL(SegmentForBusiness__c, &apos;AppExchange&apos;)
+        ),
+        ISBLANK(TEXT( PossibilityInsideSupportDuring__c ))
+    ),
+    true,
+    false
+)</errorConditionFormula>
+    <errorMessage>「掘り起こし時にインサイドでの対応可否」を選択してください。</errorMessage>
+</ValidationRule>

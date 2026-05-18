@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Complete_check</fullName>
+    <active>false</active>
+    <description>オンプレミスからクラウドに一時的に変更
+こちらクラウドで利用するか確認が必要
+
+状況がCloseまたはアンケート送信の選択時に、サマリ、原因カテゴリ、障害原因、対処方法に一つでもNULLがあればエラーを発生させる。しかし種目に作業依頼、作業依頼(v-stock)、作業依頼(農中)、作業依頼(シチズン)、停電対応、その他が選択されている場合においては、エラーを発生させない。</description>
+    <errorConditionFormula>AND(RecordType.Name = &quot;クラウド&quot;,
+OR(
+ISPICKVAL( Status , &quot;Close&quot;),
+ISPICKVAL( Status , &quot;アンケート送信&quot;)
+),
+NOT(OR(
+ISPICKVAL( Type , &quot;作業依頼&quot;),
+ISPICKVAL( Type , &quot;作業依頼(v-stock)&quot;),
+ISPICKVAL( Type , &quot;作業依頼(農中)&quot;),
+ISPICKVAL( Type , &quot;作業依頼(シチズン)&quot;),
+ISPICKVAL( Type , &quot;停電対応&quot;),
+ISPICKVAL( Type , &quot;その他&quot;)
+)
+) ,
+OR(
+ISBLANK( cause_category__c ),
+ISBLANK( summary__c ),
+ISBLANK( case__c ),
+ISBLANK( workaround__c )
+)
+)</errorConditionFormula>
+    <errorDisplayField>Status</errorDisplayField>
+    <errorMessage>Closeまたはアンケート送信が選択されている時は、原因カテゴリ、サマリ、障害原因、対処方法の全項目に値が必須です。</errorMessage>
+</ValidationRule>

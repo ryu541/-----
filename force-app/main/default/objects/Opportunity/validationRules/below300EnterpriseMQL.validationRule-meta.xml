@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>below300EnterpriseMQL</fullName>
+    <active>false</active>
+    <description>オプション（MQL)でマネジャス（エンタープライズ系製品）でオプション数量の値が300以下でエラー。</description>
+    <errorConditionFormula>IF(
+ OR(
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス エンタープライズ&quot;),
+  ISPICKVAL(MQL_Option__c, &quot;マネジャス PAPオプション エンタープライズ&quot;)
+ ),
+ MQL_OptionQuantity__c &lt;= 300,
+ false
+)</errorConditionFormula>
+    <errorMessage>オプション（MQL）でマネジャスのエンタープライズ系製品を選択した場合、
+オプション数量を300以下にはできません。</errorMessage>
+</ValidationRule>

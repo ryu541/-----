@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>manager_rule</fullName>
+    <active>false</active>
+    <description>チェックが入ってないない場合は申請できません。</description>
+    <errorConditionFormula>agreement__c  = False</errorConditionFormula>
+    <errorDisplayField>agreement__c</errorDisplayField>
+    <errorMessage>申請前にレポートラインのマネージャーと申請内容についての承諾を取得してください。</errorMessage>
+</ValidationRule>

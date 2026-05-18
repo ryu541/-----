@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsContractPeriodAddedNote__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>商談の「契約開始日(基準日)」[ContractStartDate__c] ～ 「契約満了日」[ContractEndDate__c]</description>
+    <label>契約期間備考欄追加済みフラグ</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

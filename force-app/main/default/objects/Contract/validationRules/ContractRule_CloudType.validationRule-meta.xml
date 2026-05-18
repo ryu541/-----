@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractRule_CloudType</fullName>
+    <active>false</active>
+    <description>DEV-1284 特定のレコードタイプ「クラウド」において、入力規則を利用することで特定のプロファイルユーザに対して作成・編集・削除権限を制限したい
+■サービス本部、■営業支援チーム以外のメンバーはクラウド契約レコードを作成・編集・削除不可にする。
+※Apexで契約関連のリリースをする場合は最初に必ずこの入力規則を無効化すること。</description>
+    <errorConditionFormula>AND(
+RecordType.DeveloperName = &quot;Contract_Cloud&quot;,
+NOT(
+OR(
+$Profile.Name = &quot;■サービス本部&quot; ,
+$Profile.Name = &quot;■営業支援チーム&quot;
+)
+)
+)</errorConditionFormula>
+    <errorMessage>クラウド契約レコード
+サービス本部、営業支援チーム以外のメンバーは作成・編集・削除できません。</errorMessage>
+</ValidationRule>

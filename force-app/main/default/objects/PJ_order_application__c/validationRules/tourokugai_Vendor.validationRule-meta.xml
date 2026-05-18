@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>tourokugai_Vendor</fullName>
+    <active>false</active>
+    <description>項目｢相見積もりの有無｣なしの場合､項目｢相見積りがない特別な事情｣を必須入力にします｡</description>
+    <errorConditionFormula>ISPICKVAL(IsAimitsumori__c,&quot;相見積りなし&quot;)&amp;&amp;ISBLANK(aimitsumoriganaijijyo__c)</errorConditionFormula>
+    <errorDisplayField>aimitsumoriganaijijyo__c</errorDisplayField>
+    <errorMessage>相見積もりなしの場合､項目｢相見積りがない特別な事情｣を入力してください｡</errorMessage>
+</ValidationRule>

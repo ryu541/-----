@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AccountEnvMemo__c</fullName>
+    <defaultValue>&quot;＜顧客状況＞&quot; &amp; BR() &amp;
+&quot;・現在の名刺管理方法&quot; &amp; BR() &amp;
+&quot;・現在の電話帳&quot; &amp; BR() &amp;
+&quot;・チャットツール&quot; &amp; BR() &amp;
+&quot;・Web会議ツール&quot; &amp; BR() &amp;
+&quot;・スマホ利用有無と範囲&quot; &amp; BR() &amp;
+&quot;・スマホ機種&quot; &amp; BR() &amp;
+&quot;・複合機メーカー&quot; &amp; BR() &amp;
+&quot;・フリーアドレス取り組み&quot; &amp; BR() &amp;
+&quot;・テレワーク取り組み&quot; &amp; BR() &amp;
+&quot;etc&quot; &amp; BR()</defaultValue>
+    <label>顧客環境メモ</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

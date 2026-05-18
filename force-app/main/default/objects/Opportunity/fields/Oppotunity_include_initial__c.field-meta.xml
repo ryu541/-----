@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Oppotunity_include_initial__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>2024/04より作成された新プランのイニシャル商品を含む商談</inlineHelpText>
+    <label>新プランイニシャル</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractDetailscompactlayout</fullName>
+    <fields>Name</fields>
+    <fields>ContractStatus__c</fields>
+    <fields>Quantity__c</fields>
+    <fields>OpeningDay__c</fields>
+    <fields>BaseDate__c</fields>
+    <fields>ExpirationDate__c</fields>
+    <label>契約明細コンパクトレイアウト</label>
+</CompactLayout>

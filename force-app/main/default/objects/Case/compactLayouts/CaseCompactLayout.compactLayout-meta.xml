@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CaseCompactLayout</fullName>
+    <fields>Subject</fields>
+    <fields>product_1__c</fields>
+    <fields>Type</fields>
+    <fields>OwnerId</fields>
+    <fields>case_days__c</fields>
+    <label>ケースコンパクトレイアウト</label>
+</CompactLayout>

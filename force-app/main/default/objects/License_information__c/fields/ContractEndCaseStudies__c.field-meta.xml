@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ContractEndCaseStudies__c</fullName>
+    <label>契約終了後の事例掲載可否</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OK</fullName>
+                <default>false</default>
+                <label>OK</label>
+            </value>
+            <value>
+                <fullName>NG</fullName>
+                <default>false</default>
+                <label>NG</label>
+            </value>
+            <value>
+                <fullName>取り決めなし</fullName>
+                <default>false</default>
+                <label>取り決めなし</label>
+            </value>
+            <value>
+                <fullName>未掲載</fullName>
+                <default>false</default>
+                <label>未掲載</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

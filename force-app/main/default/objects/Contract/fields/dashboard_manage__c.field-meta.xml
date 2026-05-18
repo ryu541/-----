@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>dashboard_manage__c</fullName>
+    <label>ダッシュボード</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PEOPLE</fullName>
+                <default>false</default>
+                <label>PEOPLE</label>
+            </value>
+            <value>
+                <fullName>THANKS</fullName>
+                <default>false</default>
+                <label>THANKS</label>
+            </value>
+            <value>
+                <fullName>PLACE</fullName>
+                <default>false</default>
+                <label>PLACE</label>
+            </value>
+            <value>
+                <fullName>CUSTOM</fullName>
+                <default>false</default>
+                <label>CUSTOM</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

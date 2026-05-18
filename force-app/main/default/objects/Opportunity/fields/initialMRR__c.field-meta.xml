@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>initialMRR__c</fullName>
+    <description>MQL情報関係</description>
+    <externalId>false</externalId>
+    <formula>(
+IF ( AND( ID_MQL__c  &gt;= 1 , ID_MQL__c &lt;= 1000) ,  ID_MQL__c  *  initialMRR_MQL__c , 
+  IF ( AND( ID_MQL__c  &gt;= 1001, ID_MQL__c &lt;= 3000), ID_MQL__c  *  initialMRR_MQL__c * 0.8,
+    IF ( AND( ID_MQL__c  &gt;= 3001, ID_MQL__c &lt;= 5000), ID_MQL__c  *  initialMRR_MQL__c * 0.7,
+      IF ( AND( ID_MQL__c  &gt;= 5001, ID_MQL__c &lt;= 10000), ID_MQL__c  *  initialMRR_MQL__c * 0.6,
+        IF ( ID_MQL__c  &gt;= 10001, ID_MQL__c  *  initialMRR_MQL__c  *  0.5, 0)))))
+ )
++
+(
+IF ( AND(  MQL_OptionQuantity__c   &gt;= 1 , MQL_OptionQuantity__c &lt;= 1000) ,  MQL_OptionQuantity__c  *  initialMRR_MQL_Option__c , 
+  IF ( AND( MQL_OptionQuantity__c  &gt;= 1001, MQL_OptionQuantity__c &lt;= 3000), MQL_OptionQuantity__c  *  initialMRR_MQL_Option__c * 0.8,
+    IF ( AND( MQL_OptionQuantity__c  &gt;= 3001, MQL_OptionQuantity__c &lt;= 5000), MQL_OptionQuantity__c  *  initialMRR_MQL_Option__c * 0.7,
+      IF ( AND( MQL_OptionQuantity__c  &gt;= 5001, MQL_OptionQuantity__c &lt;= 10000), MQL_OptionQuantity__c  *  initialMRR_MQL_Option__c * 0.6,
+        IF ( MQL_OptionQuantity__c  &gt;= 10001, MQL_OptionQuantity__c  *  initialMRR_MQL_Option__c  *  0.5, 0)))))
+ )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>初期MRR</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

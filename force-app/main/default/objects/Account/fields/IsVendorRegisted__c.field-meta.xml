@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsVendorRegisted__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>ベンダー登録が済んでいる場合は、こちらにチェックを入れてください</description>
+    <inlineHelpText>ベンダー登録が済んでいる場合は、こちらにチェックを入れてください</inlineHelpText>
+    <label>ベンダー登録済み</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CustomInvoicecompactlayout</fullName>
+    <fields>freeePaymentStatus__c</fields>
+    <fields>freeeSendingStatus__c</fields>
+    <fields>Amount__c</fields>
+    <fields>BillingDate__c</fields>
+    <fields>DueDate__c</fields>
+    <fields>DemandPublishLimit__c</fields>
+    <fields>SalesSlip__c</fields>
+    <label>請求コンパクトレイアウト</label>
+</CompactLayout>

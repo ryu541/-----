@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salesflag__c</fullName>
+    <description>ロールが営業統括配下の部署の場合チェックを付ける</description>
+    <formula>IF ( 
+OR(
+  CONTAINS(UserRole.Name, &apos;営業統括&apos;),
+  CONTAINS(UserRole.Name, &apos;パートナー営業本部&apos;),
+  CONTAINS(UserRole.Name, &apos;モバイル営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;ソフトバンク営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;ICT営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;KDDI営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;NTT営業本部&apos;),
+  CONTAINS(UserRole.Name, &apos;エンタープライズ営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;エンタープライズ第一チーム&apos;),
+  CONTAINS(UserRole.Name, &apos;エンタープライズ第二チーム&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューションパートナー営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューション営業本部&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューション第一営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューション営業本部第二営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューション営業本部第三営業部&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューション営業本部第三営業部第一チーム&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューション営業本部第三営業部第二チーム&apos;),
+  CONTAINS(UserRole.Name, &apos;営業支援チーム&apos;),
+  CONTAINS(UserRole.Name, &apos;マーケティング本部&apos;),
+  CONTAINS(UserRole.Name, &apos;セールスマーケティング部&apos;),
+  CONTAINS(UserRole.Name, &apos;インサイドセールス部&apos;),
+  CONTAINS(UserRole.Name, &apos;BDRチーム&apos;),
+  CONTAINS(UserRole.Name, &apos;SDRチーム&apos;)
+)
+, true,false)</formula>
+    <label>営業統括フラグ</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

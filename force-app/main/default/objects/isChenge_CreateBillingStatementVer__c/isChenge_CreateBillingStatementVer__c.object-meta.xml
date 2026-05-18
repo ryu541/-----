@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customSettingsType>Hierarchy</customSettingsType>
+    <description>https://phoneappli.backlog.jp/view/E_PA_DEV-1626
+エラーが発生した際に処理を切り替えられるように実装
+様子を見て問題なさそうであれば削除</description>
+    <enableFeeds>false</enableFeeds>
+    <label>【DEV-1626】請求明細作成処理切り替え</label>
+    <visibility>Public</visibility>
+</CustomObject>

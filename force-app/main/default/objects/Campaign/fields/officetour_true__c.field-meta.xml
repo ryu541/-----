@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>officetour_true__c</fullName>
+    <defaultValue>true</defaultValue>
+    <inlineHelpText>オフィスツアー実施の場合は、チェックあり。
+オフィスツアー以外の対応の場合は、チェックなし。</inlineHelpText>
+    <label>オフィスツアー</label>
+    <type>Checkbox</type>
+</CustomField>

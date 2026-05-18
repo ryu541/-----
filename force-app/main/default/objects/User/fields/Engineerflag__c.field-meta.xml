@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engineerflag__c</fullName>
+    <description>ロールがエンジニアリング統括配下の部署の場合チェックを付ける</description>
+    <formula>IF (
+OR(
+  CONTAINS(UserRole.Name, &apos;エンジニアリング統括&apos;),
+  CONTAINS(UserRole.Name, &apos;カスタマーサクセス&apos;),
+  CONTAINS(UserRole.Name, &apos;サービスリード&apos;),
+  CONTAINS(UserRole.Name, &apos;サービスプランニング&apos;),
+  CONTAINS(UserRole.Name, &apos;サービスオペレーション&apos;),
+  CONTAINS(UserRole.Name, &apos;サービスエンジニア&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューションデベロップメント&apos;),
+  CONTAINS(UserRole.Name, &apos;ソリューションエンジニア&apos;),
+  CONTAINS(UserRole.Name, &apos;テクニカルサポート&apos;),
+  CONTAINS(UserRole.Name, &apos;プロダクト本部&apos;),
+  CONTAINS(UserRole.Name, &apos;ヒューマンキャピタルドメイン&apos;),
+  CONTAINS(UserRole.Name, &apos;コンタクトマネジメントドメイン&apos;),
+  CONTAINS(UserRole.Name, &apos;プラットフォームドメイン&apos;),
+  CONTAINS(UserRole.Name, &apos;デザインリード&apos;),
+  CONTAINS(UserRole.Name, &apos;スマートフォンデベロップメント&apos;),
+  CONTAINS(UserRole.Name, &apos;クオリティデベロップメント&apos;),
+  CONTAINS(UserRole.Name, &apos;ドキュメントデベロップメント&apos;),
+  CONTAINS(UserRole.Name, &apos;サービス開発部&apos;),
+  CONTAINS(UserRole.Name, &apos;サービスインフラチーム&apos;),
+  CONTAINS(UserRole.Name, &apos;デベロップメントインフラ&apos;),
+  CONTAINS(UserRole.Name, &apos;プラットフォームアンドインフラストラクチャ&apos;),
+  CONTAINS(UserRole.Name, &apos;プラットフォームリライアビリティチーム&apos;),
+  CONTAINS(UserRole.Name, &apos;データエンジニアリングチーム&apos;),
+  CONTAINS(UserRole.Name, &apos;プラットフォームセキュリティチーム&apos;),
+  CONTAINS(UserRole.Name, &apos;プロダクトイネーブルメント&apos;),
+  CONTAINS(UserRole.Name, &apos;事業企画本部&apos;),
+  CONTAINS(UserRole.Name, &apos;事業戦略部&apos;)
+)
+,true,false)</formula>
+    <label>エンジニアリング統括フラグ</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

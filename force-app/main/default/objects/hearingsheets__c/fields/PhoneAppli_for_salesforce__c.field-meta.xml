@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PhoneAppli_for_salesforce__c</fullName>
+    <label>PhoneAppliを導入検討をしていただいた理由・きっかけ。</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>知人・取引先等から紹介を受けた</fullName>
+                <default>false</default>
+                <label>知人・取引先等から紹介を受けた</label>
+            </value>
+            <value>
+                <fullName>Salesforceの担当から紹介を受けた</fullName>
+                <default>false</default>
+                <label>Salesforceの担当から紹介を受けた</label>
+            </value>
+            <value>
+                <fullName>弊社が出店しているイベントに参加して興味を持った</fullName>
+                <default>false</default>
+                <label>弊社が出店しているイベントに参加して興味を持った</label>
+            </value>
+            <value>
+                <fullName>App Exchangeでみつけて興味を持った</fullName>
+                <default>false</default>
+                <label>App Exchangeでみつけて興味を持った</label>
+            </value>
+            <value>
+                <fullName>CMや広告等を見て興味を持った</fullName>
+                <default>false</default>
+                <label>CMや広告等を見て興味を持った</label>
+            </value>
+            <value>
+                <fullName>その他</fullName>
+                <default>false</default>
+                <label>その他</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Usance__c</fullName>
+    <description>E_FY20_SF_REBOOT_PRJ-136 請求：支払いサイトが自動で１ヶ月になるので商談の情報持ってきてほしい</description>
+    <inlineHelpText>請求書発行日から支払い期限までの猶予期間を入力　基本:1ヶ月</inlineHelpText>
+    <label>支払いサイト</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1ヶ月</fullName>
+                <default>false</default>
+                <label>1ヶ月</label>
+            </value>
+            <value>
+                <fullName>1.5ヶ月</fullName>
+                <default>false</default>
+                <label>1.5ヶ月</label>
+            </value>
+            <value>
+                <fullName>2ヶ月</fullName>
+                <default>false</default>
+                <label>2ヶ月</label>
+            </value>
+            <value>
+                <fullName>3ヶ月</fullName>
+                <default>false</default>
+                <label>3ヶ月</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mail_Check__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Teams投稿のためのフラグ</description>
+    <label>確認メール送信フラグ</label>
+    <type>Checkbox</type>
+</CustomField>

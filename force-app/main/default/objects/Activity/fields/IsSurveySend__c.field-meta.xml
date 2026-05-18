@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsSurveySend__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>アンケートを送信したい場合にチェック</inlineHelpText>
+    <label>アンケート送信</label>
+    <type>Checkbox</type>
+</CustomField>

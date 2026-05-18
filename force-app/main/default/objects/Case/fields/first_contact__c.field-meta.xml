@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>first_contact__c</fullName>
+    <externalId>false</externalId>
+    <formula>((DATE(VALUE(MID( TEXT(  x1stReplyDatetime__c  ), 1, 4 )),VALUE(MID( TEXT( x1stReplyDatetime__c ), 6, 2 )),VALUE(MID( TEXT( x1stReplyDatetime__c ), 9, 2 )))) -
+DATE(VALUE(MID( TEXT(  CaseOpenDatetime__c  ), 1, 4 )) ,VALUE(MID( TEXT( CaseOpenDatetime__c ), 6, 2 )) ,VALUE(MID( TEXT( CaseOpenDatetime__c ), 9, 2 )) )) * 24 * 60
++
+(VALUE(MID( TEXT(  x1stReplyDatetime__c  ), 12, 2)) - VALUE(MID( TEXT( CaseOpenDatetime__c ), 12, 2))) * 60
++
+VALUE(MID( TEXT( x1stReplyDatetime__c ), 15, 2)) - VALUE(MID( TEXT( CaseOpenDatetime__c ), 15, 2))</formula>
+    <label>一次回答時間</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

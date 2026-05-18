@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LW_IPseigen__c</fullName>
+    <label>salesforce環境にてIP制限は設定しておりますでしょうか</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>IP制限あり</fullName>
+                <default>false</default>
+                <label>IP制限あり</label>
+            </value>
+            <value>
+                <fullName>IP制限なし</fullName>
+                <default>false</default>
+                <label>IP制限なし</label>
+            </value>
+            <value>
+                <fullName>不明</fullName>
+                <default>false</default>
+                <label>不明</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
